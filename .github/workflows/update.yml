@@ -23,7 +23,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Download upstream
         run: |
@@ -44,3 +44,4 @@ jobs:
             git commit -m "chore: update Shadowrocket rules"
             git push
           fi
+

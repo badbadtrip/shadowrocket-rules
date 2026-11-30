@@ -8,6 +8,7 @@ CATEGORIES = {
     "OpenAI": "openai",
     "Anthropic": "anthropic",
     "Gemini": "google-deepmind",
+    "Spotify": "spotify",
     "AI-All": "category-ai-!cn",
 }
 
@@ -80,3 +81,4 @@ OUTPUT.mkdir(exist_ok=True)
 
 for target, content in generated.items():
     (OUTPUT / f"{target}.list").write_text(content, encoding="utf-8")
+
