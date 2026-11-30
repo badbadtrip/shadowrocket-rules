@@ -1,0 +1,46 @@
+name: Update Shadowrocket Rules
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+  push:
+    paths:
+      - 'scripts/**'
+      - '.github/workflows/update.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-rules
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download upstream
+        run: |
+          git clone --depth 1 https://github.com/v2fly/domain-list-community.git /tmp/dlc
+
+      - name: Generate Shadowrocket rules
+        run: |
+          python3 scripts/generate.py /tmp/dlc/data
+
+      - name: Commit updated rules
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rules/
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "chore: update Shadowrocket rules"
+            git push
+          fi
