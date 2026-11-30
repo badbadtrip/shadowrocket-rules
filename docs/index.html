@@ -1,0 +1,281 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shadowrocket Rules</title>
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #0d1117;
+  --panel: #161b22;
+  --border: #30363d;
+  --text: #e6edf3;
+  --muted: #8b949e;
+  --accent: #58a6ff;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 14px system-ui, sans-serif;
+}
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 32px 16px;
+}
+h1 { font-size: 30px; margin-bottom: 8px; }
+p { color: var(--muted); }
+a { color: var(--accent); }
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 24px 0;
+}
+input, select, button, textarea {
+  font: inherit;
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+input[type=search] {
+  flex: 1;
+  min-width: 160px;
+}
+input[type=checkbox] {
+  accent-color: var(--accent);
+}
+button { cursor: pointer; }
+button:hover { border-color: var(--accent); }
+.primary {
+  background: #238636;
+  border-color: #238636;
+  color: white;
+}
+.stats {
+  display: flex;
+  gap: 12px;
+  margin: 20px 0;
+}
+.stat {
+  flex: 1;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px;
+}
+.stat strong {
+  display: block;
+  font-size: 26px;
+}
+.stat span { color: var(--muted); }
+.rule {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.name {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.name small {
+  display: block;
+  color: var(--muted);
+  margin-top: 4px;
+}
+#list {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+textarea {
+  width: 100%;
+  min-height: 120px;
+  resize: vertical;
+  font-family: monospace;
+}
+#toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  padding: 12px 20px;
+  background: #238636;
+  border-radius: 8px;
+  display: none;
+}
+@media(max-width: 600px) {
+  main { padding: 16px 10px; }
+  .rule { gap: 7px; }
+  button { padding: 8px; }
+  .stat { padding: 12px; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Shadowrocket Rules</h1>
+<p>Automatically updated V2Fly GeoSite rules.</p>
+<a href="https://github.com/badbadtrip/shadowrocket-rules">
+GitHub repository
+</a>
+
+<div class="stats">
+  <div class="stat">
+    <strong id="total">-</strong>
+    <span>Categories</span>
+  </div>
+  <div class="stat">
+    <strong id="visible">-</strong>
+    <span>Matching</span>
+  </div>
+  <div class="stat">
+    <strong id="selected">0</strong>
+    <span>Selected</span>
+  </div>
+</div>
+
+<div class="toolbar">
+  <input id="search" type="search" placeholder="Search categories...">
+  <select id="policy">
+    <option>PROXY</option>
+    <option>DIRECT</option>
+    <option>REJECT</option>
+  </select>
+  <button id="clear">Clear selection</button>
+</div>
+
+<div class="toolbar">
+  <button class="primary" id="copySelected">Copy selected rules</button>
+  <button id="copyUrls">Copy selected URLs</button>
+</div>
+
+<textarea id="output" readonly
+placeholder="Selected RULE-SET entries will appear here"></textarea>
+
+<p id="status">Loading categories...</p>
+<div id="list"></div>
+</main>
+
+<div id="toast">Copied!</div>
+
+<script>
+const BASE = "https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/";
+const selected = new Set();
+let categories = [];
+
+const $ = id => document.getElementById(id);
+
+function url(name) {
+  return BASE + encodeURIComponent(name) + ".list";
+}
+
+function rule(name) {
+  return "RULE-SET," + url(name) + "," + $("policy").value;
+}
+
+async function copy(value) {
+  if (!value) return;
+  try {
+    await navigator.clipboard.writeText(value);
+    $("toast").style.display = "block";
+    setTimeout(() => $("toast").style.display = "none", 1500);
+  } catch {
+    $("output").value = value;
+    $("output").select();
+    $("status").textContent = "Copy the selected text manually.";
+  }
+}
+
+function updateSelection() {
+  $("selected").textContent = selected.size;
+  $("output").value = [...selected].map(rule).join("\n");
+}
+
+function render() {
+  const query = $("search").value.toLowerCase().trim();
+  const filtered = categories.filter(c => c.name.toLowerCase().includes(query));
+
+  $("total").textContent = categories.length;
+  $("visible").textContent = filtered.length;
+  $("list").replaceChildren();
+
+  const fragment = document.createDocumentFragment();
+
+  for (const category of filtered) {
+    const row = document.createElement("div");
+    row.className = "rule";
+
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.checked = selected.has(category.name);
+    checkbox.setAttribute("aria-label", "Select " + category.name);
+
+    checkbox.onchange = () => {
+      if (checkbox.checked) selected.add(category.name);
+      else selected.delete(category.name);
+      updateSelection();
+    };
+
+    const name = document.createElement("div");
+    name.className = "name";
+    name.textContent = category.name;
+
+    const count = document.createElement("small");
+    count.textContent = category.count.toLocaleString() + " rules";
+    name.append(count);
+
+    const urlButton = document.createElement("button");
+    urlButton.textContent = "URL";
+    urlButton.onclick = () => copy(url(category.name));
+
+    const ruleButton = document.createElement("button");
+    ruleButton.textContent = "Rule";
+    ruleButton.onclick = () => copy(rule(category.name));
+
+    row.append(checkbox, name, urlButton, ruleButton);
+    fragment.append(row);
+  }
+
+  $("list").append(fragment);
+  updateSelection();
+}
+
+$("search").oninput = render;
+$("policy").onchange = updateSelection;
+
+$("clear").onclick = () => {
+  selected.clear();
+  render();
+};
+
+$("copySelected").onclick = () =>
+  copy([...selected].map(rule).join("\n"));
+
+$("copyUrls").onclick = () =>
+  copy([...selected].map(url).join("\n"));
+
+async function init() {
+  try {
+    const response = await fetch("./catalog.json", {cache: "no-cache"});
+    if (!response.ok) throw new Error("HTTP " + response.status);
+
+    categories = await response.json();
+    $("status").textContent = "Browse and copy subscription URLs.";
+    render();
+  } catch (error) {
+    $("status").textContent = "Failed to load catalog: " + error.message;
+  }
+}
+
+init();
+</script>
+</body>
+</html>
