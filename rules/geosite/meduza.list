@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: meduza
+# Rules: 2
+DOMAIN-SUFFIX,meduza-flutter.firebaseapp.com
+DOMAIN-SUFFIX,meduza.io

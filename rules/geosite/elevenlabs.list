@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: elevenlabs
+# Rules: 3
+DOMAIN-SUFFIX,elevenlabs.com
+DOMAIN-SUFFIX,elevenlabs.io
+DOMAIN-SUFFIX,elevenlabsusercontent.com

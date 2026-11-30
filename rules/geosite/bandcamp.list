@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: bandcamp
+# Rules: 2
+DOMAIN-SUFFIX,bandcamp.com
+DOMAIN-SUFFIX,bcbits.com

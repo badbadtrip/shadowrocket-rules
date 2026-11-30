@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: deribit
+# Rules: 2
+DOMAIN,deribit.cdn.prismic.io
+DOMAIN-SUFFIX,deribit.com

@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: mixi
+# Rules: 3
+DOMAIN-SUFFIX,mixi.co.jp
+DOMAIN-SUFFIX,mixi.jp
+DOMAIN-SUFFIX,mixi.net

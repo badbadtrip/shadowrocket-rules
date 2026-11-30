@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: easylist
+# Rules: 2
+DOMAIN-SUFFIX,easylist.to
+DOMAIN-SUFFIX,lanik.us

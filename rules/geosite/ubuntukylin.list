@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: ubuntukylin
+# Rules: 2
+DOMAIN-SUFFIX,openkylin.top
+DOMAIN-SUFFIX,ubuntukylin.com

@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: mogujie
+# Rules: 3
+DOMAIN-SUFFIX,mogu.com
+DOMAIN-SUFFIX,mogucdn.com
+DOMAIN-SUFFIX,mogujie.com

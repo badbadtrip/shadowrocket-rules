@@ -1,0 +1,8 @@
+# Source: v2fly/domain-list-community
+# Category: imdb
+# Rules: 5
+DOMAIN-SUFFIX,boxofficemojo.com
+DOMAIN-SUFFIX,imdb
+DOMAIN-SUFFIX,imdb.com
+DOMAIN-SUFFIX,imdb.to
+DOMAIN-SUFFIX,media-imdb.com

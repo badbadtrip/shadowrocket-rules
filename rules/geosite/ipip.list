@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: ipip
+# Rules: 2
+DOMAIN-SUFFIX,ipip.net
+DOMAIN-SUFFIX,myip.la

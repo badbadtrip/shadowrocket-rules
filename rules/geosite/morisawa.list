@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: morisawa
+# Rules: 2
+DOMAIN-SUFFIX,morisawa.co.jp
+DOMAIN-SUFFIX,typesquare.com

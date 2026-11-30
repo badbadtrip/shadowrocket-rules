@@ -1,0 +1,8 @@
+# Source: v2fly/domain-list-community
+# Category: perplexity
+# Rules: 5
+DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
+DOMAIN,pplx-res.cloudinary.com
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,perplexity.com
+DOMAIN-SUFFIX,pplx.ai

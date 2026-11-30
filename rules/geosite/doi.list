@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: doi
+# Rules: 2
+DOMAIN-SUFFIX,doi.info
+DOMAIN-SUFFIX,doi.org

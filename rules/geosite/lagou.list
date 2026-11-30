@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: lagou
+# Rules: 2
+DOMAIN-SUFFIX,lagou.com
+DOMAIN-SUFFIX,lgstatic.com

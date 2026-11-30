@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: zeplin
+# Rules: 2
+DOMAIN-SUFFIX,zeplin.dev
+DOMAIN-SUFFIX,zeplin.io

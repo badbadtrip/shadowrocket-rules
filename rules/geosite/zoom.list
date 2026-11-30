@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: zoom
+# Rules: 3
+DOMAIN-SUFFIX,zoom.com
+DOMAIN-SUFFIX,zoom.com.cn
+DOMAIN-SUFFIX,zoom.us

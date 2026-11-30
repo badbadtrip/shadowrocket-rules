@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: threads
+# Rules: 2
+DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,threads.net

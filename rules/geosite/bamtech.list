@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: bamtech
+# Rules: 3
+DOMAIN-SUFFIX,bamgrid.com
+DOMAIN-SUFFIX,bamtech.net
+DOMAIN-SUFFIX,dmed.technology

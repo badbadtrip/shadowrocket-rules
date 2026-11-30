@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: dslreports
+# Rules: 3
+DOMAIN-SUFFIX,broadbandreports.com
+DOMAIN-SUFFIX,dslr.net
+DOMAIN-SUFFIX,dslreports.com

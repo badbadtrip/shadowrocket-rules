@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: ted
+# Rules: 2
+DOMAIN-SUFFIX,ted.com
+DOMAIN-SUFFIX,tedcdn.com

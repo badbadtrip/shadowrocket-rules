@@ -1,0 +1,7 @@
+# Source: v2fly/domain-list-community
+# Category: javdb
+# Rules: 4
+DOMAIN-SUFFIX,jav.app
+DOMAIN-SUFFIX,javdb.com
+DOMAIN-SUFFIX,jdbimgs.com
+DOMAIN-SUFFIX,jdbstatic.com

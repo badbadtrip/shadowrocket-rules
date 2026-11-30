@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: jianshu
+# Rules: 3
+DOMAIN-SUFFIX,jianshu.com
+DOMAIN-SUFFIX,jianshu.io
+DOMAIN-SUFFIX,jianshuapi.com

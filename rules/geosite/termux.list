@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: termux
+# Rules: 3
+DOMAIN-SUFFIX,termux.com
+DOMAIN-SUFFIX,termux.dev
+DOMAIN-SUFFIX,termux.org

@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: watchout
+# Rules: 2
+DOMAIN-SUFFIX,waa.tw
+DOMAIN-SUFFIX,watchout.tw

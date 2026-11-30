@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: artstation
+# Rules: 2
+DOMAIN-SUFFIX,artstation.com
+DOMAIN-SUFFIX,artstationmedia.com

@@ -1,0 +1,4 @@
+# Source: v2fly/domain-list-community
+# Category: groq
+# Rules: 1
+DOMAIN-SUFFIX,groq.com

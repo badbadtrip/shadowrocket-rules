@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: teamspeak
+# Rules: 3
+DOMAIN-SUFFIX,myteamspeak.com
+DOMAIN-SUFFIX,teamspeak-services.com
+DOMAIN-SUFFIX,teamspeak.com

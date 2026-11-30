@@ -1,0 +1,7 @@
+# Source: v2fly/domain-list-community
+# Category: apple-podcasts
+# Rules: 4
+DOMAIN,amp-api.podcasts.apple.com
+DOMAIN,podcasts.apple.com
+DOMAIN-SUFFIX,applepodcasts.com
+DOMAIN-SUFFIX,podcasts.apple.com

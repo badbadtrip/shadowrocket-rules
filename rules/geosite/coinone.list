@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: coinone
+# Rules: 3
+DOMAIN-SUFFIX,coinone.co.kr
+DOMAIN-SUFFIX,coinonecore.com
+DOMAIN-SUFFIX,coinonecorp.com

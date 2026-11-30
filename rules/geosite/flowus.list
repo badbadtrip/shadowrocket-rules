@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: flowus
+# Rules: 2
+DOMAIN-SUFFIX,allflow.cn
+DOMAIN-SUFFIX,flowus.cn

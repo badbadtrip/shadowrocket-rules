@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: kuwo
+# Rules: 3
+DOMAIN-SUFFIX,koowo.cn
+DOMAIN-SUFFIX,koowo.com
+DOMAIN-SUFFIX,kuwo.cn

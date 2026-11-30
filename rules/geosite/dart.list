@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: dart
+# Rules: 3
+DOMAIN-SUFFIX,dart.dev
+DOMAIN-SUFFIX,dartlang.org
+DOMAIN-SUFFIX,dartpad.dev

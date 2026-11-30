@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: redis
+# Rules: 2
+DOMAIN-SUFFIX,redis.io
+DOMAIN-SUFFIX,redislabs.com

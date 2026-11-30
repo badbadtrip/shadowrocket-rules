@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: wolai
+# Rules: 3
+DOMAIN-SUFFIX,wol.tv
+DOMAIN-SUFFIX,wolai.com
+DOMAIN-SUFFIX,wostatic.cn

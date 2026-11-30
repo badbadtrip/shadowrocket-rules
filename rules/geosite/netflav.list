@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: netflav
+# Rules: 3
+DOMAIN-SUFFIX,netflav.com
+DOMAIN-SUFFIX,netflav1.com
+DOMAIN-SUFFIX,netflav5.com

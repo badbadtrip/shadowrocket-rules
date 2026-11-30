@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: certum
+# Rules: 3
+DOMAIN-SUFFIX,certum.pl
+DOMAIN-SUFFIX,ocsp-certum.com
+DOMAIN-SUFFIX,ocsp-responder.com

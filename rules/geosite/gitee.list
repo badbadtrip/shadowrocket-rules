@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: gitee
+# Rules: 3
+DOMAIN-SUFFIX,gitee.com
+DOMAIN-SUFFIX,gitee.io
+DOMAIN-SUFFIX,giteeusercontent.com

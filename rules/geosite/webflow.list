@@ -1,0 +1,7 @@
+# Source: v2fly/domain-list-community
+# Category: webflow
+# Rules: 4
+DOMAIN-SUFFIX,webflow-ext.com
+DOMAIN-SUFFIX,webflow.com
+DOMAIN-SUFFIX,webflow.io
+DOMAIN-SUFFIX,website-files.com

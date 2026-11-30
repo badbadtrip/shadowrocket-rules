@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: ogury
+# Rules: 3
+DOMAIN-SUFFIX,ogury.co
+DOMAIN-SUFFIX,ogury.com
+DOMAIN-SUFFIX,presage.io

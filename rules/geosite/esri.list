@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: esri
+# Rules: 3
+DOMAIN-SUFFIX,arcgis.com
+DOMAIN-SUFFIX,arcgisonline.com
+DOMAIN-SUFFIX,esri.com

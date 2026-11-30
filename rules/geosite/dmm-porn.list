@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: dmm-porn
+# Rules: 3
+DOMAIN-SUFFIX,dmm.co.jp
+DOMAIN-SUFFIX,dmmrex.com
+DOMAIN-SUFFIX,fanza.jp

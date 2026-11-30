@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: certinomis
+# Rules: 2
+DOMAIN-SUFFIX,certinomis.com
+DOMAIN-SUFFIX,certinomis.fr

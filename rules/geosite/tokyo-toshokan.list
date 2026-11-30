@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: tokyo-toshokan
+# Rules: 3
+DOMAIN-SUFFIX,tokyo-tosho.net
+DOMAIN-SUFFIX,tokyotosho.info
+DOMAIN-SUFFIX,tokyotosho.se

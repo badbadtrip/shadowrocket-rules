@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: deppon
+# Rules: 3
+DOMAIN-SUFFIX,deppon.com
+DOMAIN-SUFFIX,deppon.com.cn
+DOMAIN-SUFFIX,dpma.cc

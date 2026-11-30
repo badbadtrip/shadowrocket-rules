@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: kktv
+# Rules: 3
+DOMAIN-SUFFIX,kktv.com.tw
+DOMAIN-SUFFIX,kktv.me
+DOMAIN-SUFFIX,theater-kktv.cdn.hinet.net

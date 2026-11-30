@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: aiqicha
+# Rules: 3
+DOMAIN-SUFFIX,aiqicha.baidu.com
+DOMAIN-SUFFIX,aiqicha.cn
+DOMAIN-SUFFIX,aiqicha.com

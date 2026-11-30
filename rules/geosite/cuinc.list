@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: cuinc
+# Rules: 2
+DOMAIN-SUFFIX,cuinc.oen.tw
+DOMAIN-SUFFIX,cuinc.tw

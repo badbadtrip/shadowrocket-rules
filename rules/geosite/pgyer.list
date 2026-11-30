@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: pgyer
+# Rules: 3
+DOMAIN-SUFFIX,frontjs.com
+DOMAIN-SUFFIX,pgyer.com
+DOMAIN-SUFFIX,tracup.com

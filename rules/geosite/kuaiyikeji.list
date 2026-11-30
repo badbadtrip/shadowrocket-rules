@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: kuaiyikeji
+# Rules: 3
+DOMAIN-SUFFIX,dengguobi.com
+DOMAIN-SUFFIX,houyicaiji.com
+DOMAIN-SUFFIX,jinglingbiaozhu.com

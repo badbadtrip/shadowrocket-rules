@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: homedepot
+# Rules: 2
+DOMAIN-SUFFIX,homedepot-static.com
+DOMAIN-SUFFIX,homedepot.com

@@ -1,0 +1,7 @@
+# Source: v2fly/domain-list-community
+# Category: standardchartered
+# Rules: 4
+DOMAIN,standchartbank.sc.omtrdc.net
+DOMAIN,standchartbank.tt.omtrdc.net
+DOMAIN-SUFFIX,sc.com
+DOMAIN-SUFFIX,standardchartered.com

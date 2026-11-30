@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: scenesource
+# Rules: 3
+DOMAIN-SUFFIX,predb.me
+DOMAIN-SUFFIX,scenesource.me
+DOMAIN-SUFFIX,scnsrc.me

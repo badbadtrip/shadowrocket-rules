@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: ptt
+# Rules: 3
+DOMAIN-SUFFIX,ptt.cc
+DOMAIN-SUFFIX,ptt2.cc
+DOMAIN-SUFFIX,ptt3.cc

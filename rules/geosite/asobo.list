@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: asobo
+# Rules: 3
+DOMAIN,flightsimulator.azureedge.net
+DOMAIN-SUFFIX,asobostudio.com
+DOMAIN-SUFFIX,flightsimulator.com

@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: identrust
+# Rules: 3
+DOMAIN-SUFFIX,identrust.co.uk
+DOMAIN-SUFFIX,identrust.com
+DOMAIN-SUFFIX,identrust.net

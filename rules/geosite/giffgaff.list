@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: giffgaff
+# Rules: 2
+DOMAIN-SUFFIX,giffgaff.com
+DOMAIN-SUFFIX,giffgaff.design

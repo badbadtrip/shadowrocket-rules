@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: duyaoss
+# Rules: 2
+DOMAIN-SUFFIX,duyaoss.com
+DOMAIN-SUFFIX,duyaossr.com

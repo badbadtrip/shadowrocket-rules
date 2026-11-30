@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: douban
+# Rules: 3
+DOMAIN-SUFFIX,douban.com
+DOMAIN-SUFFIX,douban.fm
+DOMAIN-SUFFIX,doubanio.com

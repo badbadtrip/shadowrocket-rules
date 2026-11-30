@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: heyzo
+# Rules: 2
+DOMAIN-SUFFIX,heydoga.com
+DOMAIN-SUFFIX,heyzo.com

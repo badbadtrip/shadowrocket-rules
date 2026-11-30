@@ -1,0 +1,7 @@
+# Source: v2fly/domain-list-community
+# Category: intercom
+# Rules: 4
+DOMAIN-SUFFIX,intercom.com
+DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,intercomassets.com
+DOMAIN-SUFFIX,intercomcdn.com

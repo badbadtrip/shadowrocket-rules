@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: ciweimao
+# Rules: 3
+DOMAIN-SUFFIX,ciweimao.com
+DOMAIN-SUFFIX,hbooker.com
+DOMAIN-SUFFIX,kuangxiangit.com

@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: gamesplanet
+# Rules: 3
+DOMAIN-SUFFIX,gamesplanet.com
+DOMAIN-SUFFIX,gametap.com
+DOMAIN-SUFFIX,gpstatic.com

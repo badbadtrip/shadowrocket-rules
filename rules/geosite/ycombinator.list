@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: ycombinator
+# Rules: 2
+DOMAIN-SUFFIX,startupschool.org
+DOMAIN-SUFFIX,ycombinator.com

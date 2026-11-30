@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: dandanplay
+# Rules: 2
+DOMAIN-SUFFIX,dandanplay.com
+DOMAIN-SUFFIX,dandanplay.net

@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: goproxy
+# Rules: 2
+DOMAIN-SUFFIX,goproxy.cn
+DOMAIN-SUFFIX,goproxy.io

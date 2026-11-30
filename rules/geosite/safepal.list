@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: safepal
+# Rules: 2
+DOMAIN-SUFFIX,isafepal.com
+DOMAIN-SUFFIX,safepal.com

@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: tianyancha
+# Rules: 2
+DOMAIN-SUFFIX,jindidata.com
+DOMAIN-SUFFIX,tianyancha.com

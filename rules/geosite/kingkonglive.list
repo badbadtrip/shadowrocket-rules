@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: kingkonglive
+# Rules: 2
+DOMAIN-SUFFIX,kingkong.com.tw
+DOMAIN-SUFFIX,kingkongapp.com

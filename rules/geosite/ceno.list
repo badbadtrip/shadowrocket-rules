@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: ceno
+# Rules: 2
+DOMAIN-SUFFIX,ceno.app
+DOMAIN-SUFFIX,censorship.no

@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: pawchive
+# Rules: 2
+DOMAIN-SUFFIX,pawchive.pw
+DOMAIN-SUFFIX,pawchive.st

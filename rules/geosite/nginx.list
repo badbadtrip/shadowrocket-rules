@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: nginx
+# Rules: 2
+DOMAIN-SUFFIX,nginx.com
+DOMAIN-SUFFIX,nginx.org

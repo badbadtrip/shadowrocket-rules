@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: ideco-ru
+# Rules: 3
+DOMAIN-SUFFIX,ideco.dev
+DOMAIN-SUFFIX,ideco.ru
+DOMAIN-SUFFIX,idecosoftware.ru

@@ -1,0 +1,8 @@
+# Source: v2fly/domain-list-community
+# Category: mxroute
+# Rules: 5
+DOMAIN-SUFFIX,mxlogin.com
+DOMAIN-SUFFIX,mxroute.com
+DOMAIN-SUFFIX,mxroutedocs.com
+DOMAIN-SUFFIX,mxroutehelp.com
+DOMAIN-SUFFIX,mxrouting.net

@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: github1s
+# Rules: 2
+DOMAIN-SUFFIX,github1s.com
+DOMAIN-SUFFIX,sourcegraph.com

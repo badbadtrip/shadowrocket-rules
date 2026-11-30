@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: squirrelvpn
+# Rules: 2
+DOMAIN-SUFFIX,squirrelgroup.net
+DOMAIN-SUFFIX,squirrelvpn.com

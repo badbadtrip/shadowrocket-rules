@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: deezer
+# Rules: 2
+DOMAIN-SUFFIX,deezer.com
+DOMAIN-SUFFIX,dzcdn.net

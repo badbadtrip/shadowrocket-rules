@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: bitly
+# Rules: 3
+DOMAIN-SUFFIX,bit.ly
+DOMAIN-SUFFIX,bitly.com
+DOMAIN-SUFFIX,bitly.is

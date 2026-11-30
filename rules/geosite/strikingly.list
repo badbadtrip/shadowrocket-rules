@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: strikingly
+# Rules: 3
+DOMAIN-SUFFIX,mystrikingly.com
+DOMAIN-SUFFIX,strikingly.com
+DOMAIN-SUFFIX,strikinglycdn.com

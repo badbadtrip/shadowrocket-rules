@@ -1,0 +1,7 @@
+# Source: v2fly/domain-list-community
+# Category: messenger
+# Rules: 4
+DOMAIN-SUFFIX,fbmessenger.com
+DOMAIN-SUFFIX,m.me
+DOMAIN-SUFFIX,messenger.com
+DOMAIN-SUFFIX,nbabot.net

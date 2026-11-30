@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: scmp
+# Rules: 2
+DOMAIN-SUFFIX,i-scmp.com
+DOMAIN-SUFFIX,scmp.com

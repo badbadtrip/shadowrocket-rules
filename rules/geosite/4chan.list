@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: 4chan
+# Rules: 3
+DOMAIN-SUFFIX,4cdn.org
+DOMAIN-SUFFIX,4chan.org
+DOMAIN-SUFFIX,4channel.org

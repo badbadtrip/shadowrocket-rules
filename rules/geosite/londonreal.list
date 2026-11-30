@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: londonreal
+# Rules: 2
+DOMAIN-SUFFIX,freedomplatform.tv
+DOMAIN-SUFFIX,londonreal.tv

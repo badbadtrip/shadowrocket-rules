@@ -1,0 +1,4 @@
+# Source: v2fly/domain-list-community
+# Category: udacity
+# Rules: 1
+DOMAIN-SUFFIX,udacity.com

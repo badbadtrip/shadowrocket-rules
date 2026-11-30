@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: op
+# Rules: 2
+DOMAIN,opgg-static.akamaized.net
+DOMAIN-SUFFIX,op.gg

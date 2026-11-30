@@ -1,0 +1,7 @@
+# Source: v2fly/domain-list-community
+# Category: sxl
+# Rules: 4
+DOMAIN-SUFFIX,mysxl.cn
+DOMAIN-SUFFIX,sxl.cn
+DOMAIN-SUFFIX,sxlcdn.cn
+DOMAIN-SUFFIX,sxlcdn.com

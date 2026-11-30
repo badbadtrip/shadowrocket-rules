@@ -1,0 +1,7 @@
+# Source: v2fly/domain-list-community
+# Category: snk
+# Rules: 4
+DOMAIN-SUFFIX,snk-corp.co.jp
+DOMAIN-SUFFIX,snk-corp.info
+DOMAIN-SUFFIX,snkesports.com
+DOMAIN-SUFFIX,snkplaymore.info

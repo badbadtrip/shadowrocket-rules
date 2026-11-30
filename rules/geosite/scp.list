@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: scp
+# Rules: 3
+DOMAIN-SUFFIX,scp-wiki.net
+DOMAIN-SUFFIX,scpdb.org
+DOMAIN-SUFFIX,scpwiki.com

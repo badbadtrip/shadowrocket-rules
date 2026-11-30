@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: rebrandly
+# Rules: 2
+DOMAIN-SUFFIX,rb.gy
+DOMAIN-SUFFIX,rebrandly.com

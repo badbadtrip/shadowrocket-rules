@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: geetest
+# Rules: 2
+DOMAIN,geetest.datasink.sensorsdata.cn
+DOMAIN-SUFFIX,geetest.com

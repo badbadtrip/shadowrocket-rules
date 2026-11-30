@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: blender
+# Rules: 3
+DOMAIN-SUFFIX,bigbuckbunny.org
+DOMAIN-SUFFIX,blender.org
+DOMAIN-SUFFIX,elephantsdream.org

@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: bluesky
+# Rules: 3
+DOMAIN-SUFFIX,bsky.app
+DOMAIN-SUFFIX,bsky.network
+DOMAIN-SUFFIX,bsky.social

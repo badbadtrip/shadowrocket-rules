@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: nexusmods
+# Rules: 2
+DOMAIN-SUFFIX,nexus-cdn.com
+DOMAIN-SUFFIX,nexusmods.com

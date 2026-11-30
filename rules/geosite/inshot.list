@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: inshot
+# Rules: 3
+DOMAIN-SUFFIX,inshot.cc
+DOMAIN-SUFFIX,inshot.com
+DOMAIN-SUFFIX,inshotapp.com

@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: fibank
+# Rules: 3
+DOMAIN-SUFFIX,fibank.bg
+DOMAIN-SUFFIX,meawallet.app
+DOMAIN-SUFFIX,myfin.bg

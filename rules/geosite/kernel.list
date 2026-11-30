@@ -1,0 +1,4 @@
+# Source: v2fly/domain-list-community
+# Category: kernel
+# Rules: 1
+DOMAIN-SUFFIX,kernel.org

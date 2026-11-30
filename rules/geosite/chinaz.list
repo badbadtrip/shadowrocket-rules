@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: chinaz
+# Rules: 2
+DOMAIN-SUFFIX,chinaz.com
+DOMAIN-SUFFIX,chinaz.net

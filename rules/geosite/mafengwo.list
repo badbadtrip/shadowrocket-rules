@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: mafengwo
+# Rules: 3
+DOMAIN-SUFFIX,mafengwo.cn
+DOMAIN-SUFFIX,mafengwo.com
+DOMAIN-SUFFIX,mafengwo.net

@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: servicepipe
+# Rules: 2
+DOMAIN-SUFFIX,servicepipe.ru
+DOMAIN-SUFFIX,servicepipe.tech

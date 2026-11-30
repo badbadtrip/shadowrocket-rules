@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: pptv
+# Rules: 3
+DOMAIN-SUFFIX,pplive.cn
+DOMAIN-SUFFIX,pplive.com
+DOMAIN-SUFFIX,pptv.com

@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: kubakuba
+# Rules: 2
+DOMAIN-SUFFIX,kubakuba.global
+DOMAIN-SUFFIX,kubakuba1996.com

@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: npmjs
+# Rules: 3
+DOMAIN-SUFFIX,npm.community
+DOMAIN-SUFFIX,npmjs.com
+DOMAIN-SUFFIX,npmjs.org

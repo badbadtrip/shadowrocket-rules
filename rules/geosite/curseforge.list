@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: curseforge
+# Rules: 2
+DOMAIN-SUFFIX,curseforge.com
+DOMAIN-SUFFIX,forgecdn.net

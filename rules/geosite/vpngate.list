@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: vpngate
+# Rules: 3
+DOMAIN-SUFFIX,opengw.net
+DOMAIN-SUFFIX,vpngate.jp
+DOMAIN-SUFFIX,vpngate.net

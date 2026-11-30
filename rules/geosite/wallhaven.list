@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: wallhaven
+# Rules: 2
+DOMAIN-SUFFIX,wallhaven.cc
+DOMAIN-SUFFIX,whvn.cc

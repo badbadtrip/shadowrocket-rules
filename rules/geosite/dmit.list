@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: dmit
+# Rules: 2
+DOMAIN-SUFFIX,dmit.io
+DOMAIN-SUFFIX,dmit.sh

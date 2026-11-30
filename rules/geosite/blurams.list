@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: blurams
+# Rules: 2
+DOMAIN-SUFFIX,blurams.app
+DOMAIN-SUFFIX,blurams.com

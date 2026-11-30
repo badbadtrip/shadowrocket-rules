@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: sci
+# Rules: 2
+DOMAIN-SUFFIX,isiknowledge.com
+DOMAIN-SUFFIX,newisiknowledge.com

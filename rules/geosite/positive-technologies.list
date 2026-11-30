@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: positive-technologies
+# Rules: 3
+DOMAIN-SUFFIX,ptcloud.ru
+DOMAIN-SUFFIX,ptsecurity.com
+DOMAIN-SUFFIX,standoff365.com

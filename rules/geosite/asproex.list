@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: asproex
+# Rules: 2
+DOMAIN-SUFFIX,asproex.com
+DOMAIN-SUFFIX,asproexapi.com

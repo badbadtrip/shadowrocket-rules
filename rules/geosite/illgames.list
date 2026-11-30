@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: illgames
+# Rules: 2
+DOMAIN-SUFFIX,illgames.jp
+DOMAIN-SUFFIX,japan-illgames.com

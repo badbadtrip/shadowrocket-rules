@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: jquery
+# Rules: 3
+DOMAIN-SUFFIX,jquery.com
+DOMAIN-SUFFIX,jquerymobile.com
+DOMAIN-SUFFIX,jqueryui.com

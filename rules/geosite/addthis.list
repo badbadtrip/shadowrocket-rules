@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: addthis
+# Rules: 3
+DOMAIN-SUFFIX,addthis.com
+DOMAIN-SUFFIX,addthiscdn.com
+DOMAIN-SUFFIX,addthisedge.com

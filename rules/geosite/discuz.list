@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: discuz
+# Rules: 3
+DOMAIN-SUFFIX,comsenz.com
+DOMAIN-SUFFIX,discuz.net
+DOMAIN-SUFFIX,discuz.org

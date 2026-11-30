@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: aixcoder
+# Rules: 2
+DOMAIN-SUFFIX,aixcoder.com
+DOMAIN-SUFFIX,nnthink.com

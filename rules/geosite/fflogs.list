@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: fflogs
+# Rules: 3
+DOMAIN-SUFFIX,fflogs.com
+DOMAIN-SUFFIX,rpglogs.cn
+DOMAIN-SUFFIX,rpglogs.com

@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: polymer
+# Rules: 2
+DOMAIN-SUFFIX,polymer-project.org
+DOMAIN-SUFFIX,polymerproject.org

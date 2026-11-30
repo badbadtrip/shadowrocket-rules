@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: v2ray
+# Rules: 3
+DOMAIN-SUFFIX,v2fly.org
+DOMAIN-SUFFIX,v2ray.com
+DOMAIN-SUFFIX,v2ray.cool

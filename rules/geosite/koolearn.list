@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: koolearn
+# Rules: 3
+DOMAIN-SUFFIX,koocdn.com
+DOMAIN-SUFFIX,koolearn.com
+DOMAIN-SUFFIX,koopass.com

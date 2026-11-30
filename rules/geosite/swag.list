@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: swag
+# Rules: 3
+DOMAIN-SUFFIX,5w.ag
+DOMAIN-SUFFIX,swag-live.co
+DOMAIN-SUFFIX,swag.live

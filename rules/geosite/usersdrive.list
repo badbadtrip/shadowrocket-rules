@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: usersdrive
+# Rules: 2
+DOMAIN-SUFFIX,userdrive.org
+DOMAIN-SUFFIX,usersdrive.com

@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: jutongbao
+# Rules: 3
+DOMAIN-SUFFIX,guanggaotongapp.cn
+DOMAIN-SUFFIX,jutongbao.online
+DOMAIN-SUFFIX,jutongbao.top

@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: apkmirror
+# Rules: 2
+DOMAIN,apkmirror.disqus.com
+DOMAIN-SUFFIX,apkmirror.com

@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: nikkan-gendai
+# Rules: 2
+DOMAIN-SUFFIX,gendai.net
+DOMAIN-SUFFIX,nikkan-gendai.com

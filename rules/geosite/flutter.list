@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: flutter
+# Rules: 3
+DOMAIN-SUFFIX,flutter.dev
+DOMAIN-SUFFIX,flutterapp.com
+DOMAIN-SUFFIX,pub.dev

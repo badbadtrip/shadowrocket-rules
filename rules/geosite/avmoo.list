@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: avmoo
+# Rules: 3
+DOMAIN-SUFFIX,avmoo.click
+DOMAIN-SUFFIX,avmoo.com
+DOMAIN-SUFFIX,tellme.pw

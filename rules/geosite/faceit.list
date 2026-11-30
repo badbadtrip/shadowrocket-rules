@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: faceit
+# Rules: 3
+DOMAIN-SUFFIX,faceit-cdn.net
+DOMAIN-SUFFIX,faceit.com
+DOMAIN-SUFFIX,fce.gg

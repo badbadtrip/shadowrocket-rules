@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: librewolf
+# Rules: 2
+DOMAIN-SUFFIX,librewolf.dev
+DOMAIN-SUFFIX,librewolf.net

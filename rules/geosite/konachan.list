@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: konachan
+# Rules: 2
+DOMAIN-SUFFIX,konachan.com
+DOMAIN-SUFFIX,konachan.net

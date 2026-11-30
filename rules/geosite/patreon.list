@@ -1,0 +1,7 @@
+# Source: v2fly/domain-list-community
+# Category: patreon
+# Rules: 4
+DOMAIN,live-patreon-marketing.pantheonsite.io
+DOMAIN-SUFFIX,patreon.com
+DOMAIN-SUFFIX,patreoncommunity.com
+DOMAIN-SUFFIX,patreonusercontent.com

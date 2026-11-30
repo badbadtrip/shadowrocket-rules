@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: globalvoices
+# Rules: 2
+DOMAIN-SUFFIX,globalvoices.org
+DOMAIN-SUFFIX,globalvoicesonline.org

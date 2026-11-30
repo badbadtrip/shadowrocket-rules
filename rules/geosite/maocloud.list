@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: maocloud
+# Rules: 3
+DOMAIN-SUFFIX,maoyun.com
+DOMAIN-SUFFIX,maoyuncloud.cn
+DOMAIN-SUFFIX,maoyuncloud.com

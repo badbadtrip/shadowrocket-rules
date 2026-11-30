@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: postimages
+# Rules: 2
+DOMAIN-SUFFIX,postimages.org
+DOMAIN-SUFFIX,postimg.cc

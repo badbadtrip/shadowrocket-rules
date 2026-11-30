@@ -1,4 +1,6 @@
 # Source: v2fly/domain-list-community
+# Category: openai
+# Rules: 24
 DOMAIN,browser-intake-datadoghq.com
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io

@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: manus
+# Rules: 2
+DOMAIN-SUFFIX,manus.im
+DOMAIN-SUFFIX,manuscdn.com

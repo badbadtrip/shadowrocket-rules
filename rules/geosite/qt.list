@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: qt
+# Rules: 2
+DOMAIN-SUFFIX,qt-project.org
+DOMAIN-SUFFIX,qt.io

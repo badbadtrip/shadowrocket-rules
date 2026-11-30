@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: dsn-host
+# Rules: 3
+DOMAIN-SUFFIX,ds-servers.com
+DOMAIN-SUFFIX,dsn.host
+DOMAIN-SUFFIX,dsncdn.net

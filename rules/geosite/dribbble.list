@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: dribbble
+# Rules: 2
+DOMAIN-SUFFIX,drbl.in
+DOMAIN-SUFFIX,dribbble.com

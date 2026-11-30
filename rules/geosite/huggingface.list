@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: huggingface
+# Rules: 3
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,hf.space
+DOMAIN-SUFFIX,huggingface.co

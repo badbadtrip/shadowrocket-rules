@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: flibusta
+# Rules: 2
+DOMAIN-SUFFIX,flibusta.is
+DOMAIN-SUFFIX,flisland.net

@@ -1,0 +1,7 @@
+# Source: v2fly/domain-list-community
+# Category: ethereum
+# Rules: 4
+DOMAIN-SUFFIX,devcon.org
+DOMAIN-SUFFIX,ethereum.foundation
+DOMAIN-SUFFIX,ethereum.org
+DOMAIN-SUFFIX,etherscan.io

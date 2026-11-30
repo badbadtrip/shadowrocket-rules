@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: chesscom
+# Rules: 2
+DOMAIN-SUFFIX,chess.com
+DOMAIN-SUFFIX,chesscomfiles.com

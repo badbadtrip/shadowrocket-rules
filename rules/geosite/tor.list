@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: tor
+# Rules: 3
+DOMAIN-SUFFIX,exit
+DOMAIN-SUFFIX,onion
+DOMAIN-SUFFIX,tor

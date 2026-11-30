@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: rumble
+# Rules: 2
+DOMAIN-SUFFIX,rmbl.ws
+DOMAIN-SUFFIX,rumble.com

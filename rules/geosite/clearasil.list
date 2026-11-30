@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: clearasil
+# Rules: 3
+DOMAIN-SUFFIX,clearasil.cn
+DOMAIN-SUFFIX,clearasil.com.cn
+DOMAIN-SUFFIX,clearasil.us

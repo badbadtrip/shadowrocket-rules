@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: openwrt
+# Rules: 2
+DOMAIN-SUFFIX,lede-project.org
+DOMAIN-SUFFIX,openwrt.org

@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: haskell
+# Rules: 3
+DOMAIN-SUFFIX,haskell.org
+DOMAIN-SUFFIX,haskellstack.org
+DOMAIN-SUFFIX,stackage.org

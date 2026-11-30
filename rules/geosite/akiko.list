@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: akiko
+# Rules: 3
+DOMAIN-SUFFIX,akikocorp.cn
+DOMAIN-SUFFIX,emoriko.com
+DOMAIN-SUFFIX,sukasuka.cn

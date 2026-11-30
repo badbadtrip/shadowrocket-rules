@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: coolapk
+# Rules: 3
+DOMAIN-SUFFIX,coolapk.com
+DOMAIN-SUFFIX,coolapkmarket.com
+DOMAIN-SUFFIX,coolapkmarket.net

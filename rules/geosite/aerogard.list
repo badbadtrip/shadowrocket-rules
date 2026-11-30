@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: aerogard
+# Rules: 3
+DOMAIN-SUFFIX,aerogard.com.au
+DOMAIN-SUFFIX,aerogard.com.cn
+DOMAIN-SUFFIX,aerogardcn.com

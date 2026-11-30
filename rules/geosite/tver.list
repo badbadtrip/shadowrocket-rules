@@ -1,0 +1,8 @@
+# Source: v2fly/domain-list-community
+# Category: tver
+# Rules: 5
+DOMAIN-SUFFIX,dogatch.jp
+DOMAIN-SUFFIX,gorin.jp
+DOMAIN-SUFFIX,screens-lab.jp
+DOMAIN-SUFFIX,tver.co.jp
+DOMAIN-SUFFIX,tver.jp

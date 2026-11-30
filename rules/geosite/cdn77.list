@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: cdn77
+# Rules: 2
+DOMAIN-SUFFIX,cdn77.com
+DOMAIN-SUFFIX,cdn77.org

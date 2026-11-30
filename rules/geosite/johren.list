@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: johren
+# Rules: 2
+DOMAIN-SUFFIX,johren.games
+DOMAIN-SUFFIX,johren.net

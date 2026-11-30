@@ -1,4 +1,6 @@
 # Source: v2fly/domain-list-community
+# Category: spotify
+# Rules: 28
 DOMAIN,adeventtracker.spotify.com
 DOMAIN,adstudio-assets.scdn.co
 DOMAIN,audio-ak-spotify-com.akamaized.net

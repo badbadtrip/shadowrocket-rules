@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: vrchat
+# Rules: 3
+DOMAIN-SUFFIX,vrchat.cloud
+DOMAIN-SUFFIX,vrchat.com
+DOMAIN-SUFFIX,vrchat.net

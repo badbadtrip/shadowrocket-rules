@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: realitykings
+# Rules: 2
+DOMAIN-SUFFIX,realitykings.com
+DOMAIN-SUFFIX,rk.com

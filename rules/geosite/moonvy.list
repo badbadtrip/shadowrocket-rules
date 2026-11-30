@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: moonvy
+# Rules: 2
+DOMAIN-SUFFIX,moonvy.com
+DOMAIN-SUFFIX,moonvy.cool

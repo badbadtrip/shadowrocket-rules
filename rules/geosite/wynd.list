@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: wynd
+# Rules: 2
+DOMAIN-SUFFIX,wynd.network
+DOMAIN-SUFFIX,wyndlabs.ai

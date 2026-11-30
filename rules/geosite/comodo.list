@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: comodo
+# Rules: 2
+DOMAIN-SUFFIX,comodo.com
+DOMAIN-SUFFIX,comodo.net

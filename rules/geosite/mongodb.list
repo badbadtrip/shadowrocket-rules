@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: mongodb
+# Rules: 2
+DOMAIN-SUFFIX,mongodb.com
+DOMAIN-SUFFIX,mongodb.org

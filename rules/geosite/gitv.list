@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: gitv
+# Rules: 2
+DOMAIN-SUFFIX,gitv.cn
+DOMAIN-SUFFIX,gitv.tv

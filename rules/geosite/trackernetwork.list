@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: trackernetwork
+# Rules: 3
+DOMAIN-SUFFIX,thetrackernetwork.com
+DOMAIN-SUFFIX,tracker.gg
+DOMAIN-SUFFIX,tracker.network

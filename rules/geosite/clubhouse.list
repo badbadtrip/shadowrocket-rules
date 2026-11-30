@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: clubhouse
+# Rules: 3
+DOMAIN-SUFFIX,clubhouse.com
+DOMAIN-SUFFIX,clubhouseapi.com
+DOMAIN-SUFFIX,joinclubhouse.com

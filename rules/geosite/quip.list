@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: quip
+# Rules: 3
+DOMAIN-SUFFIX,quip-cdn.com
+DOMAIN-SUFFIX,quip.com
+DOMAIN-SUFFIX,quipelements.com

@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: tongfang
+# Rules: 3
+DOMAIN-SUFFIX,mechrevo.com
+DOMAIN-SUFFIX,thtf.com.cn
+DOMAIN-SUFFIX,tongfangpc.com

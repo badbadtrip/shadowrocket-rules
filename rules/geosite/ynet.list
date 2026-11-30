@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: ynet
+# Rules: 3
+DOMAIN-SUFFIX,ynet.cn
+DOMAIN-SUFFIX,ynet.com
+DOMAIN-SUFFIX,ynet.com.cn

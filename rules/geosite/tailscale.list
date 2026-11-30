@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: tailscale
+# Rules: 3
+DOMAIN-SUFFIX,tailscale.com
+DOMAIN-SUFFIX,tailscale.io
+DOMAIN-SUFFIX,ts.net

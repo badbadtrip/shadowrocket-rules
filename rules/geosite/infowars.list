@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: infowars
+# Rules: 3
+DOMAIN-SUFFIX,banned.video
+DOMAIN-SUFFIX,infowars.com
+DOMAIN-SUFFIX,infowarsmedia.com

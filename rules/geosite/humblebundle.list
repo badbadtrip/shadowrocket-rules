@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: humblebundle
+# Rules: 2
+DOMAIN,hb.imgix.net
+DOMAIN-SUFFIX,humblebundle.com

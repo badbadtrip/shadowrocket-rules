@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: bilibili2
+# Rules: 3
+DOMAIN-SUFFIX,bili2.cc
+DOMAIN-SUFFIX,bili888.com
+DOMAIN-SUFFIX,bili999.com

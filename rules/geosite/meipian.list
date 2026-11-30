@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: meipian
+# Rules: 3
+DOMAIN-SUFFIX,ivwen.com
+DOMAIN-SUFFIX,meipian.cn
+DOMAIN-SUFFIX,meipian.me

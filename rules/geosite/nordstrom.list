@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: nordstrom
+# Rules: 2
+DOMAIN-SUFFIX,nordstrom.com
+DOMAIN-SUFFIX,nordstrommedia.com

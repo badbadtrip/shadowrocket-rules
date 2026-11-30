@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: aviasales
+# Rules: 3
+DOMAIN-SUFFIX,aviasales.com
+DOMAIN-SUFFIX,aviasales.ru
+DOMAIN-SUFFIX,avs.io

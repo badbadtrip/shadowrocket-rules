@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: filimo
+# Rules: 2
+DOMAIN-SUFFIX,filimo.com
+DOMAIN-SUFFIX,filimo.school

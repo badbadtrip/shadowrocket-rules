@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: plutotv
+# Rules: 2
+DOMAIN-SUFFIX,pluto.tv
+DOMAIN-SUFFIX,plutotv.net

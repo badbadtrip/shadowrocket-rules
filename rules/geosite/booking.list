@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: booking
+# Rules: 3
+DOMAIN-SUFFIX,booking.cn
+DOMAIN-SUFFIX,booking.com
+DOMAIN-SUFFIX,bstatic.com

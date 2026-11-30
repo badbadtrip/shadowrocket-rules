@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: startpage
+# Rules: 2
+DOMAIN-SUFFIX,ixquick.com
+DOMAIN-SUFFIX,startpage.com

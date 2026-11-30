@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: haveibeenpwned
+# Rules: 2
+DOMAIN-SUFFIX,haveibeenpwned.com
+DOMAIN-SUFFIX,pwnedpasswords.com

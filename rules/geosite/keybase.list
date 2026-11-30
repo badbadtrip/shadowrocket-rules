@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: keybase
+# Rules: 2
+DOMAIN-SUFFIX,keybase.io
+DOMAIN-SUFFIX,keybaseapi.com

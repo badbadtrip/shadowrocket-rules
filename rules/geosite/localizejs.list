@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: localizejs
+# Rules: 3
+DOMAIN-SUFFIX,localizecdn.com
+DOMAIN-SUFFIX,localizejs.com
+DOMAIN-SUFFIX,localizestatus.com

@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: newgrounds
+# Rules: 2
+DOMAIN-SUFFIX,newgrounds.com
+DOMAIN-SUFFIX,ngfiles.com

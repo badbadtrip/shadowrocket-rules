@@ -1,0 +1,8 @@
+# Source: v2fly/domain-list-community
+# Category: timeweb
+# Rules: 5
+DOMAIN-SUFFIX,timeweb.cloud
+DOMAIN-SUFFIX,timeweb.com
+DOMAIN-SUFFIX,timeweb.tech
+DOMAIN-SUFFIX,timewebcloud.kz
+DOMAIN-SUFFIX,twcstorage.ru

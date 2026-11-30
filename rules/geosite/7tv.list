@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: 7tv
+# Rules: 2
+DOMAIN-SUFFIX,7tv.app
+DOMAIN-SUFFIX,7tv.io

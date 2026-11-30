@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: coupang
+# Rules: 2
+DOMAIN-SUFFIX,coupang.com
+DOMAIN-SUFFIX,coupangcdn.com

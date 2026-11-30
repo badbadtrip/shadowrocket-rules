@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: bootstrap
+# Rules: 2
+DOMAIN-SUFFIX,bootstrapcdn.com
+DOMAIN-SUFFIX,getbootstrap.com

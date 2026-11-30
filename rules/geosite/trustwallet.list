@@ -1,0 +1,4 @@
+# Source: v2fly/domain-list-community
+# Category: trustwallet
+# Rules: 1
+DOMAIN-SUFFIX,trustwallet.com

@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: paofuyun
+# Rules: 2
+DOMAIN-SUFFIX,paofu.cloud
+DOMAIN-SUFFIX,paofuyun.me

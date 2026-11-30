@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: myoffice-ru
+# Rules: 2
+DOMAIN-SUFFIX,myoffice.ru
+DOMAIN-SUFFIX,myoffice.team

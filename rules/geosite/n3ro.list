@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: n3ro
+# Rules: 3
+DOMAIN-SUFFIX,n3ro.lol
+DOMAIN-SUFFIX,n3ro.net
+DOMAIN-SUFFIX,n3ro.wtf

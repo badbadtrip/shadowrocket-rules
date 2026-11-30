@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: radiko
+# Rules: 3
+DOMAIN-SUFFIX,radiko-cf.com
+DOMAIN-SUFFIX,radiko.jp
+DOMAIN-SUFFIX,smartstream.ne.jp

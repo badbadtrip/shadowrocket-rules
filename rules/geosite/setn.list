@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: setn
+# Rules: 2
+DOMAIN-SUFFIX,setn.com
+DOMAIN-SUFFIX,settv.com.tw

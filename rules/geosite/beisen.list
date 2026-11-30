@@ -1,0 +1,11 @@
+# Source: v2fly/domain-list-community
+# Category: beisen
+# Rules: 8
+DOMAIN-SUFFIX,beisen.cn
+DOMAIN-SUFFIX,beisen.com
+DOMAIN-SUFFIX,beisenapp.com
+DOMAIN-SUFFIX,beisencloud.com
+DOMAIN-SUFFIX,beisenpaas.com
+DOMAIN-SUFFIX,bsurl.cc
+DOMAIN-SUFFIX,bsurl.cn
+DOMAIN-SUFFIX,zhiye.com

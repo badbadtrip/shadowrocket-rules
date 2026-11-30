@@ -1,0 +1,8 @@
+# Source: v2fly/domain-list-community
+# Category: wink
+# Rules: 5
+DOMAIN-SUFFIX,more.tv
+DOMAIN-SUFFIX,restream-media.net
+DOMAIN-SUFFIX,restream.ru
+DOMAIN-SUFFIX,wink.am
+DOMAIN-SUFFIX,wink.ru

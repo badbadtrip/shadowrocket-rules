@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: boxun
+# Rules: 2
+DOMAIN-SUFFIX,bowenpress.com
+DOMAIN-SUFFIX,boxun.com

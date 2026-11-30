@@ -1,0 +1,9 @@
+# Source: v2fly/domain-list-community
+# Category: sonemic
+# Rules: 6
+DOMAIN-SUFFIX,glitchwave.com
+DOMAIN-SUFFIX,rateyourmusic.com
+DOMAIN-SUFFIX,rym.fm
+DOMAIN-SUFFIX,snmc.io
+DOMAIN-SUFFIX,sonematic.net
+DOMAIN-SUFFIX,sonemic.com

@@ -1,0 +1,10 @@
+# Source: v2fly/domain-list-community
+# Category: pikpak
+# Rules: 7
+DOMAIN,o4504926511693824.ingest.sentry.io
+DOMAIN-SUFFIX,mypikpak.com
+DOMAIN-SUFFIX,mypikpak.net
+DOMAIN-SUFFIX,pickpackapp.com
+DOMAIN-SUFFIX,pikpak.io
+DOMAIN-SUFFIX,pikpak.me
+DOMAIN-SUFFIX,pikpakdrive.com

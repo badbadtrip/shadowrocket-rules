@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: letsencrypt
+# Rules: 3
+DOMAIN-SUFFIX,lencr.org
+DOMAIN-SUFFIX,letsencrypt.com
+DOMAIN-SUFFIX,letsencrypt.org

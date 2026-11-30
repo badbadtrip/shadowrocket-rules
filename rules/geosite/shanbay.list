@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: shanbay
+# Rules: 2
+DOMAIN-SUFFIX,baydn.com
+DOMAIN-SUFFIX,shanbay.com

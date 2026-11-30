@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: fcbox
+# Rules: 2
+DOMAIN-SUFFIX,fcbox.com
+DOMAIN-SUFFIX,fcboxmall.com

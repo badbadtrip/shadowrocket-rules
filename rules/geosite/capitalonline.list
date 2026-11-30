@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: capitalonline
+# Rules: 2
+DOMAIN-SUFFIX,capitalonline.net
+DOMAIN-SUFFIX,mirrors.yun-idc.com

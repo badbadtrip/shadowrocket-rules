@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: wise
+# Rules: 2
+DOMAIN-SUFFIX,transferwise.com
+DOMAIN-SUFFIX,wise.com

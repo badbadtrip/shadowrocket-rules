@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: skyeng
+# Rules: 2
+DOMAIN-SUFFIX,sky.pro
+DOMAIN-SUFFIX,skyeng.ru

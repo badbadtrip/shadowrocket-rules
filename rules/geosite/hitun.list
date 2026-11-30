@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: hitun
+# Rules: 2
+DOMAIN-SUFFIX,hitun.io
+DOMAIN-SUFFIX,xn--90wwvt03e.com

@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: mydirtyhobby
+# Rules: 2
+DOMAIN-SUFFIX,mdhcdn.com
+DOMAIN-SUFFIX,mydirtyhobby.com

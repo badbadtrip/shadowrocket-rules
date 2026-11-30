@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: fastlane
+# Rules: 2
+DOMAIN-SUFFIX,fastlane.ci
+DOMAIN-SUFFIX,fastlane.tools

@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: cowlevel
+# Rules: 2
+DOMAIN-SUFFIX,cdncl.net
+DOMAIN-SUFFIX,cowlevel.net

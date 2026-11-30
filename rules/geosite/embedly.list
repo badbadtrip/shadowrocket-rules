@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: embedly
+# Rules: 3
+DOMAIN-SUFFIX,embed.ly
+DOMAIN-SUFFIX,embedly.com
+DOMAIN-SUFFIX,playerjs.io

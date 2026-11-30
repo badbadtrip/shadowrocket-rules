@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: sourcehut
+# Rules: 2
+DOMAIN-SUFFIX,sourcehut.org
+DOMAIN-SUFFIX,sr.ht

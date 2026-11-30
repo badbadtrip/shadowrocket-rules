@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: cloudinary
+# Rules: 2
+DOMAIN-SUFFIX,cloudinary.com
+DOMAIN-SUFFIX,cloudinary.net

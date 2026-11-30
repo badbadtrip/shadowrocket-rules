@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: trello
+# Rules: 2
+DOMAIN-SUFFIX,trello.com
+DOMAIN-SUFFIX,trellocdn.com

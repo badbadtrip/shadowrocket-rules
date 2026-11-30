@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: ggsel
+# Rules: 2
+DOMAIN-SUFFIX,ggsel.com
+DOMAIN-SUFFIX,ggsel.net

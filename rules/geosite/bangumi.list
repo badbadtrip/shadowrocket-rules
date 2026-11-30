@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: bangumi
+# Rules: 3
+DOMAIN-SUFFIX,bangumi.tv
+DOMAIN-SUFFIX,bgm.tv
+DOMAIN-SUFFIX,chii.in

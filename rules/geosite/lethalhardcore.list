@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: lethalhardcore
+# Rules: 2
+DOMAIN-SUFFIX,lethalhardcore.com
+DOMAIN-SUFFIX,lethalhardcorevr.com

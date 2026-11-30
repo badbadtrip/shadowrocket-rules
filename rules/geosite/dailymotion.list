@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: dailymotion
+# Rules: 3
+DOMAIN-SUFFIX,dailymotion.com
+DOMAIN-SUFFIX,dm-event.net
+DOMAIN-SUFFIX,dmcdn.net

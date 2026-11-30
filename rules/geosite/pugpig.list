@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: pugpig
+# Rules: 3
+DOMAIN-SUFFIX,pugpig-dev.com
+DOMAIN-SUFFIX,pugpig-stage.com
+DOMAIN-SUFFIX,pugpig.com

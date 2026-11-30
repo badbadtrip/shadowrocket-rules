@@ -1,0 +1,4 @@
+# Source: v2fly/domain-list-community
+# Category: metacritic
+# Rules: 1
+DOMAIN-SUFFIX,metacritic.com

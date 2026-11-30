@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: category-forums-ir
+# Rules: 2
+DOMAIN-SUFFIX,quera.ir
+DOMAIN-SUFFIX,quera.org

@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: nypost
+# Rules: 3
+DOMAIN-SUFFIX,nypost.com
+DOMAIN-SUFFIX,nypost.help
+DOMAIN-SUFFIX,nypostreprints.com

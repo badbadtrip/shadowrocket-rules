@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: ck101
+# Rules: 3
+DOMAIN-SUFFIX,ck101.com
+DOMAIN-SUFFIX,ckcdn.com
+DOMAIN-SUFFIX,ckck.fun

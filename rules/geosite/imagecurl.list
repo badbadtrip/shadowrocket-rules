@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: imagecurl
+# Rules: 3
+DOMAIN-SUFFIX,imagecurl.com
+DOMAIN-SUFFIX,imagecurl.org
+DOMAIN-SUFFIX,imgcrl.org

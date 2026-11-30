@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: wistia
+# Rules: 3
+DOMAIN-SUFFIX,embedwistia-a.akamaihd.net
+DOMAIN-SUFFIX,wistia.com
+DOMAIN-SUFFIX,wistia.net

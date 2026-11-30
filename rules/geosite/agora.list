@@ -1,0 +1,8 @@
+# Source: v2fly/domain-list-community
+# Category: agora
+# Rules: 5
+DOMAIN-SUFFIX,agora.io
+DOMAIN-SUFFIX,agoraio.cn
+DOMAIN-SUFFIX,agoralab.co
+DOMAIN-SUFFIX,easemob.com
+DOMAIN-SUFFIX,shengwang.cn

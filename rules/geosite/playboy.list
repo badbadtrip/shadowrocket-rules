@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: playboy
+# Rules: 3
+DOMAIN-SUFFIX,playboy.com
+DOMAIN-SUFFIX,playboy.com.uk
+DOMAIN-SUFFIX,playboyplus.com

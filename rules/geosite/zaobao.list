@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: zaobao
+# Rules: 3
+DOMAIN-SUFFIX,zaobao.com
+DOMAIN-SUFFIX,zaobao.com.sg
+DOMAIN-SUFFIX,zaobao.sg

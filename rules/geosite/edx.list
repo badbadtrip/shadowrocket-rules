@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: edx
+# Rules: 2
+DOMAIN-SUFFIX,edx-cdn.org
+DOMAIN-SUFFIX,edx.org

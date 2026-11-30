@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: segmentfault
+# Rules: 2
+DOMAIN-SUFFIX,segmentfault.com
+DOMAIN-SUFFIX,sifou.com

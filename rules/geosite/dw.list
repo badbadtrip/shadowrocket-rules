@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: dw
+# Rules: 2
+DOMAIN,deutschewelle.h-cdn.com
+DOMAIN-SUFFIX,dw.com

@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: anon-v
+# Rules: 2
+DOMAIN-SUFFIX,anon-v.com
+DOMAIN-SUFFIX,anon-v.lol

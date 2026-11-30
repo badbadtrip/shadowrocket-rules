@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: duitang
+# Rules: 2
+DOMAIN-SUFFIX,dtstatic.com
+DOMAIN-SUFFIX,duitang.com

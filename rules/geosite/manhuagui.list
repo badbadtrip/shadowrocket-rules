@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: manhuagui
+# Rules: 2
+DOMAIN-SUFFIX,manhuagui.com
+DOMAIN-SUFFIX,mhgui.com

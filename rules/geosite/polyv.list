@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: polyv
+# Rules: 2
+DOMAIN-SUFFIX,polyv.net
+DOMAIN-SUFFIX,videocc.net

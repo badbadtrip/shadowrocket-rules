@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: pandanet
+# Rules: 2
+DOMAIN-SUFFIX,joyjoy.net
+DOMAIN-SUFFIX,pandanet-igs.com

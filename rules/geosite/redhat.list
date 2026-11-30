@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: redhat
+# Rules: 2
+DOMAIN-SUFFIX,redhat.com
+DOMAIN-SUFFIX,redhat.org

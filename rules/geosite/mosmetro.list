@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: mosmetro
+# Rules: 2
+DOMAIN-SUFFIX,mosmetro.ru
+DOMAIN-SUFFIX,mosmetro.tech

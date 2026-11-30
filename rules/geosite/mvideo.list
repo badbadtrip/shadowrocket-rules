@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: mvideo
+# Rules: 3
+DOMAIN,mvideo.edna.io
+DOMAIN-SUFFIX,acmvid.com
+DOMAIN-SUFFIX,mvideo.ru

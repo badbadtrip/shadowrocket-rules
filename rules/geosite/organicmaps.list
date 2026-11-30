@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: organicmaps
+# Rules: 2
+DOMAIN-SUFFIX,omaps.app
+DOMAIN-SUFFIX,organicmaps.app

@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: poe
+# Rules: 2
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,poecdn.net

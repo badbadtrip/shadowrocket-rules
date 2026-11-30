@@ -1,0 +1,4 @@
+# Source: v2fly/domain-list-community
+# Category: shorturl
+# Rules: 1
+DOMAIN-SUFFIX,shorturl.at

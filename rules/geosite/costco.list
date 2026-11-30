@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: costco
+# Rules: 3
+DOMAIN-SUFFIX,costco-static.com
+DOMAIN-SUFFIX,costco.com
+DOMAIN-SUFFIX,costcobusinessdelivery.com

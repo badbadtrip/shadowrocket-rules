@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: winline
+# Rules: 3
+DOMAIN-SUFFIX,win-line.ru
+DOMAIN-SUFFIX,winline.ru
+DOMAIN-SUFFIX,winlinebet.ru

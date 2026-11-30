@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: softether
+# Rules: 2
+DOMAIN-SUFFIX,softether-download.com
+DOMAIN-SUFFIX,softether.org

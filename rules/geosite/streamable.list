@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: streamable
+# Rules: 2
+DOMAIN-SUFFIX,embed-cdn.com
+DOMAIN-SUFFIX,streamable.com

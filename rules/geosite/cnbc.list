@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: cnbc
+# Rules: 3
+DOMAIN-SUFFIX,cnbc.com
+DOMAIN-SUFFIX,cnbccouncils.com
+DOMAIN-SUFFIX,cnbcfm.com

@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: whoosh
+# Rules: 2
+DOMAIN-SUFFIX,whoosh-bike.ru
+DOMAIN-SUFFIX,whoosh.bike

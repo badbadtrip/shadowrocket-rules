@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: secom
+# Rules: 3
+DOMAIN-SUFFIX,managedpki.ne.jp
+DOMAIN-SUFFIX,secom.co.jp
+DOMAIN-SUFFIX,secomtrust.net

@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: nicegram
+# Rules: 3
+DOMAIN-SUFFIX,adsgram.ai
+DOMAIN-SUFFIX,nicegram.app
+DOMAIN-SUFFIX,nicegram.cloud

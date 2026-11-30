@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: musixmatch
+# Rules: 2
+DOMAIN-SUFFIX,musixmatch.com
+DOMAIN-SUFFIX,mxmcdn.net

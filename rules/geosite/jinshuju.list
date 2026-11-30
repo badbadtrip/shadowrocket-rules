@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: jinshuju
+# Rules: 3
+DOMAIN-SUFFIX,jinshuju.net
+DOMAIN-SUFFIX,jinshujucdn.com
+DOMAIN-SUFFIX,jsj.top
