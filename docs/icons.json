@@ -1,0 +1,990 @@
+{
+  "1337x": {
+    "path": "icons/color/1337x.svg",
+    "type": "color"
+  },
+  "4chan": {
+    "path": "icons/color/4chan.svg",
+    "type": "color"
+  },
+  "accuweather": {
+    "path": "icons/mono/accuweather.svg",
+    "type": "mono"
+  },
+  "acer": {
+    "path": "icons/mono/acer.svg",
+    "type": "mono"
+  },
+  "activision": {
+    "path": "icons/mono/activision.svg",
+    "type": "mono"
+  },
+  "adblock": {
+    "path": "icons/mono/adblock.svg",
+    "type": "mono"
+  },
+  "adblockplus": {
+    "path": "icons/mono/adblockplus.svg",
+    "type": "mono"
+  },
+  "adguard": {
+    "path": "icons/mono/adguard.svg",
+    "type": "mono"
+  },
+  "adidas": {
+    "path": "icons/mono/adidas.svg",
+    "type": "mono"
+  },
+  "adobe": {
+    "path": "icons/color/adobe.svg",
+    "type": "color"
+  },
+  "afdian": {
+    "path": "icons/mono/afdian.svg",
+    "type": "mono"
+  },
+  "agora": {
+    "path": "icons/mono/agora.svg",
+    "type": "mono"
+  },
+  "airbnb": {
+    "path": "icons/mono/airbnb.svg",
+    "type": "mono"
+  },
+  "airchina": {
+    "path": "icons/mono/airchina.svg",
+    "type": "mono"
+  },
+  "akamai": {
+    "path": "icons/color/akamai.svg",
+    "type": "color"
+  },
+  "alibabacloud": {
+    "path": "icons/mono/alibabacloud.svg",
+    "type": "mono"
+  },
+  "aliyun": {
+    "path": "icons/color/aliyun.svg",
+    "type": "color"
+  },
+  "amazon": {
+    "path": "icons/color/amazon.svg",
+    "type": "color"
+  },
+  "amd": {
+    "path": "icons/mono/amd.svg",
+    "type": "mono"
+  },
+  "amp": {
+    "path": "icons/mono/amp.svg",
+    "type": "mono"
+  },
+  "anaconda": {
+    "path": "icons/color/anaconda.svg",
+    "type": "color"
+  },
+  "android": {
+    "path": "icons/color/android.svg",
+    "type": "color"
+  },
+  "anthropic": {
+    "path": "icons/color/anthropic.svg",
+    "type": "color"
+  },
+  "aparat": {
+    "path": "icons/mono/aparat.svg",
+    "type": "mono"
+  },
+  "apifox": {
+    "path": "icons/mono/apifox.svg",
+    "type": "mono"
+  },
+  "apple": {
+    "path": "icons/color/apple.svg",
+    "type": "color"
+  },
+  "apple-music": {
+    "path": "icons/color/apple-music.svg",
+    "type": "color"
+  },
+  "apple-podcasts": {
+    "path": "icons/color/apple-podcasts.svg",
+    "type": "color"
+  },
+  "archiveofourown": {
+    "path": "icons/mono/archiveofourown.svg",
+    "type": "mono"
+  },
+  "archlinux": {
+    "path": "icons/mono/archlinux.svg",
+    "type": "mono"
+  },
+  "artstation": {
+    "path": "icons/mono/artstation.svg",
+    "type": "mono"
+  },
+  "asus": {
+    "path": "icons/color/asus.svg",
+    "type": "color"
+  },
+  "atlassian": {
+    "path": "icons/color/atlassian.svg",
+    "type": "color"
+  },
+  "autodesk": {
+    "path": "icons/mono/autodesk.svg",
+    "type": "mono"
+  },
+  "aws": {
+    "path": "icons/color/aws.svg",
+    "type": "color"
+  },
+  "azure": {
+    "path": "icons/color/azure.svg",
+    "type": "color"
+  },
+  "baidu": {
+    "path": "icons/color/baidu.svg",
+    "type": "color"
+  },
+  "bandcamp": {
+    "path": "icons/color/bandcamp.svg",
+    "type": "color"
+  },
+  "beats": {
+    "path": "icons/mono/beats.svg",
+    "type": "mono"
+  },
+  "bilibili": {
+    "path": "icons/color/bilibili.svg",
+    "type": "color"
+  },
+  "binance": {
+    "path": "icons/mono/binance.svg",
+    "type": "mono"
+  },
+  "bing": {
+    "path": "icons/color/bing.svg",
+    "type": "color"
+  },
+  "bitly": {
+    "path": "icons/color/bitly.svg",
+    "type": "color"
+  },
+  "bitwarden": {
+    "path": "icons/mono/bitwarden.svg",
+    "type": "mono"
+  },
+  "blender": {
+    "path": "icons/color/blender.svg",
+    "type": "color"
+  },
+  "bluesky": {
+    "path": "icons/color/bluesky.svg",
+    "type": "color"
+  },
+  "bmw": {
+    "path": "icons/mono/bmw.svg",
+    "type": "mono"
+  },
+  "bootstrap": {
+    "path": "icons/color/bootstrap.svg",
+    "type": "color"
+  },
+  "broadcom": {
+    "path": "icons/color/broadcom.svg",
+    "type": "color"
+  },
+  "buymeacoffee": {
+    "path": "icons/mono/buymeacoffee.svg",
+    "type": "mono"
+  },
+  "buypass": {
+    "path": "icons/color/buypass.svg",
+    "type": "color"
+  },
+  "bytedance": {
+    "path": "icons/mono/bytedance.svg",
+    "type": "mono"
+  },
+  "canonical": {
+    "path": "icons/color/canonical.svg",
+    "type": "color"
+  },
+  "cbs": {
+    "path": "icons/mono/cbs.svg",
+    "type": "mono"
+  },
+  "cdprojekt": {
+    "path": "icons/mono/cdprojekt.svg",
+    "type": "mono"
+  },
+  "cisco": {
+    "path": "icons/color/cisco.svg",
+    "type": "color"
+  },
+  "clarivate": {
+    "path": "icons/mono/clarivate.svg",
+    "type": "mono"
+  },
+  "cloudflare": {
+    "path": "icons/color/cloudflare.svg",
+    "type": "color"
+  },
+  "cloudinary": {
+    "path": "icons/mono/cloudinary.svg",
+    "type": "mono"
+  },
+  "clubhouse": {
+    "path": "icons/mono/clubhouse.svg",
+    "type": "mono"
+  },
+  "cnblogs": {
+    "path": "icons/color/cnblogs.svg",
+    "type": "color"
+  },
+  "cnet": {
+    "path": "icons/mono/cnet.svg",
+    "type": "mono"
+  },
+  "cnn": {
+    "path": "icons/mono/cnn.svg",
+    "type": "mono"
+  },
+  "code": {
+    "path": "icons/color/code.svg",
+    "type": "color"
+  },
+  "codeberg": {
+    "path": "icons/color/codeberg.svg",
+    "type": "color"
+  },
+  "codecademy": {
+    "path": "icons/mono/codecademy.svg",
+    "type": "mono"
+  },
+  "codeforces": {
+    "path": "icons/mono/codeforces.svg",
+    "type": "mono"
+  },
+  "coinbase": {
+    "path": "icons/coinbase.svg",
+    "type": "mono"
+  },
+  "contentful": {
+    "path": "icons/mono/contentful.svg",
+    "type": "mono"
+  },
+  "costco": {
+    "path": "icons/color/costco.svg",
+    "type": "color"
+  },
+  "coursera": {
+    "path": "icons/mono/coursera.svg",
+    "type": "mono"
+  },
+  "creativecommons": {
+    "path": "icons/mono/creativecommons.svg",
+    "type": "mono"
+  },
+  "csdn": {
+    "path": "icons/mono/csdn.svg",
+    "type": "mono"
+  },
+  "curseforge": {
+    "path": "icons/mono/curseforge.svg",
+    "type": "mono"
+  },
+  "cursor": {
+    "path": "icons/mono/cursor.svg",
+    "type": "mono"
+  },
+  "dailymotion": {
+    "path": "icons/mono/dailymotion.svg",
+    "type": "mono"
+  },
+  "dart": {
+    "path": "icons/color/dart.svg",
+    "type": "color"
+  },
+  "dazn": {
+    "path": "icons/mono/dazn.svg",
+    "type": "mono"
+  },
+  "debian": {
+    "path": "icons/mono/debian.svg",
+    "type": "mono"
+  },
+  "deepin": {
+    "path": "icons/mono/deepin.svg",
+    "type": "mono"
+  },
+  "deepseek": {
+    "path": "icons/color/deepseek.svg",
+    "type": "color"
+  },
+  "deezer": {
+    "path": "icons/color/deezer.svg",
+    "type": "color"
+  },
+  "dell": {
+    "path": "icons/color/dell.svg",
+    "type": "color"
+  },
+  "deviantart": {
+    "path": "icons/mono/deviantart.svg",
+    "type": "mono"
+  },
+  "digitalocean": {
+    "path": "icons/mono/digitalocean.svg",
+    "type": "mono"
+  },
+  "discord": {
+    "path": "icons/color/discord.svg",
+    "type": "color"
+  },
+  "discourse": {
+    "path": "icons/mono/discourse.svg",
+    "type": "mono"
+  },
+  "disqus": {
+    "path": "icons/mono/disqus.svg",
+    "type": "mono"
+  },
+  "dji": {
+    "path": "icons/mono/dji.svg",
+    "type": "mono"
+  },
+  "dmm": {
+    "path": "icons/mono/dmm.svg",
+    "type": "mono"
+  },
+  "docker": {
+    "path": "icons/color/docker.svg",
+    "type": "color"
+  },
+  "doi": {
+    "path": "icons/mono/doi.svg",
+    "type": "mono"
+  },
+  "douban": {
+    "path": "icons/mono/douban.svg",
+    "type": "mono"
+  },
+  "dribbble": {
+    "path": "icons/mono/dribbble.svg",
+    "type": "mono"
+  },
+  "dropbox": {
+    "path": "icons/color/dropbox.svg",
+    "type": "color"
+  },
+  "duckduckgo": {
+    "path": "icons/color/duckduckgo.svg",
+    "type": "color"
+  },
+  "duolingo": {
+    "path": "icons/color/duolingo.svg",
+    "type": "color"
+  },
+  "ea": {
+    "path": "icons/mono/ea.svg",
+    "type": "mono"
+  },
+  "ebay": {
+    "path": "icons/color/ebay.svg",
+    "type": "color"
+  },
+  "edx": {
+    "path": "icons/mono/edx.svg",
+    "type": "mono"
+  },
+  "egghead": {
+    "path": "icons/mono/egghead.svg",
+    "type": "mono"
+  },
+  "electron": {
+    "path": "icons/color/electron.svg",
+    "type": "color"
+  },
+  "elevenlabs": {
+    "path": "icons/mono/elevenlabs.svg",
+    "type": "mono"
+  },
+  "elsevier": {
+    "path": "icons/mono/elsevier.svg",
+    "type": "mono"
+  },
+  "embark": {
+    "path": "icons/mono/embark.svg",
+    "type": "mono"
+  },
+  "envato": {
+    "path": "icons/mono/envato.svg",
+    "type": "mono"
+  },
+  "epicgames": {
+    "path": "icons/mono/epicgames.svg",
+    "type": "mono"
+  },
+  "espressif": {
+    "path": "icons/color/espressif.svg",
+    "type": "color"
+  },
+  "esri": {
+    "path": "icons/mono/esri.svg",
+    "type": "mono"
+  },
+  "ethereum": {
+    "path": "icons/color/ethereum.svg",
+    "type": "color"
+  },
+  "evernote": {
+    "path": "icons/color/evernote.svg",
+    "type": "color"
+  },
+  "f-droid": {
+    "path": "icons/color/f-droid.svg",
+    "type": "color"
+  },
+  "facebook": {
+    "path": "icons/color/facebook.svg",
+    "type": "color"
+  },
+  "faceit": {
+    "path": "icons/mono/faceit.svg",
+    "type": "mono"
+  },
+  "fandom": {
+    "path": "icons/mono/fandom.svg",
+    "type": "mono"
+  },
+  "farfetch": {
+    "path": "icons/mono/farfetch.svg",
+    "type": "mono"
+  },
+  "fastlane": {
+    "path": "icons/mono/fastlane.svg",
+    "type": "mono"
+  },
+  "fastly": {
+    "path": "icons/mono/fastly.svg",
+    "type": "mono"
+  },
+  "fedora": {
+    "path": "icons/color/fedora.svg",
+    "type": "color"
+  },
+  "feedly": {
+    "path": "icons/color/feedly.svg",
+    "type": "color"
+  },
+  "figma": {
+    "path": "icons/color/figma.svg",
+    "type": "color"
+  },
+  "firebase": {
+    "path": "icons/color/firebase.svg",
+    "type": "color"
+  },
+  "firefox": {
+    "path": "icons/color/firefox.svg",
+    "type": "color"
+  },
+  "flatpak": {
+    "path": "icons/color/flatpak.svg",
+    "type": "color"
+  },
+  "flickr": {
+    "path": "icons/mono/flickr.svg",
+    "type": "mono"
+  },
+  "flutter": {
+    "path": "icons/color/flutter.svg",
+    "type": "color"
+  },
+  "fluxer": {
+    "path": "icons/color/fluxer.svg",
+    "type": "color"
+  },
+  "fontawesome": {
+    "path": "icons/color/fontawesome.svg",
+    "type": "color"
+  },
+  "fox": {
+    "path": "icons/mono/fox.svg",
+    "type": "mono"
+  },
+  "framer": {
+    "path": "icons/color/framer.svg",
+    "type": "color"
+  },
+  "freecodecamp": {
+    "path": "icons/mono/freecodecamp.svg",
+    "type": "mono"
+  },
+  "gandi": {
+    "path": "icons/mono/gandi.svg",
+    "type": "mono"
+  },
+  "gitbook": {
+    "path": "icons/color/gitbook.svg",
+    "type": "color"
+  },
+  "gitee": {
+    "path": "icons/color/gitee.svg",
+    "type": "color"
+  },
+  "github": {
+    "path": "icons/mono/github.svg",
+    "type": "mono"
+  },
+  "github-copilot": {
+    "path": "icons/color/github-copilot.svg",
+    "type": "color"
+  },
+  "gitlab": {
+    "path": "icons/color/gitlab.svg",
+    "type": "color"
+  },
+  "godaddy": {
+    "path": "icons/color/godaddy.svg",
+    "type": "color"
+  },
+  "gofundme": {
+    "path": "icons/mono/gofundme.svg",
+    "type": "mono"
+  },
+  "golang": {
+    "path": "icons/color/golang.svg",
+    "type": "color"
+  },
+  "goodreads": {
+    "path": "icons/color/goodreads.svg",
+    "type": "color"
+  },
+  "google": {
+    "path": "icons/color/google.svg",
+    "type": "color"
+  },
+  "google-gemini": {
+    "path": "icons/color/google-gemini.svg",
+    "type": "color"
+  },
+  "google-play": {
+    "path": "icons/color/google-play.svg",
+    "type": "color"
+  },
+  "google-scholar": {
+    "path": "icons/color/google-scholar.svg",
+    "type": "color"
+  },
+  "googlegemini": {
+    "path": "icons/googlegemini.svg",
+    "type": "mono"
+  },
+  "googleplay": {
+    "path": "icons/googleplay.svg",
+    "type": "mono"
+  },
+  "googlescholar": {
+    "path": "icons/googlescholar.svg",
+    "type": "mono"
+  },
+  "grapheneos": {
+    "path": "icons/mono/grapheneos.svg",
+    "type": "mono"
+  },
+  "gravatar": {
+    "path": "icons/mono/gravatar.svg",
+    "type": "mono"
+  },
+  "habr": {
+    "path": "icons/mono/habr.svg",
+    "type": "mono"
+  },
+  "hashicorp": {
+    "path": "icons/mono/hashicorp.svg",
+    "type": "mono"
+  },
+  "haskell": {
+    "path": "icons/mono/haskell.svg",
+    "type": "mono"
+  },
+  "haveibeenpwned": {
+    "path": "icons/mono/haveibeenpwned.svg",
+    "type": "mono"
+  },
+  "hbo": {
+    "path": "icons/color/hbo.svg",
+    "type": "color"
+  },
+  "hetzner": {
+    "path": "icons/color/hetzner.svg",
+    "type": "color"
+  },
+  "hikvision": {
+    "path": "icons/color/hikvision.svg",
+    "type": "color"
+  },
+  "homebrew": {
+    "path": "icons/color/homebrew.svg",
+    "type": "color"
+  },
+  "honor": {
+    "path": "icons/mono/honor.svg",
+    "type": "mono"
+  },
+  "hp": {
+    "path": "icons/color/hp.svg",
+    "type": "color"
+  },
+  "hpe": {
+    "path": "icons/color/hpe.svg",
+    "type": "color"
+  },
+  "hsbc": {
+    "path": "icons/mono/hsbc.svg",
+    "type": "mono"
+  },
+  "huawei": {
+    "path": "icons/color/huawei.svg",
+    "type": "color"
+  },
+  "huggingface": {
+    "path": "icons/mono/huggingface.svg",
+    "type": "mono"
+  },
+  "hulu": {
+    "path": "icons/color/hulu.svg",
+    "type": "color"
+  },
+  "humblebundle": {
+    "path": "icons/mono/humblebundle.svg",
+    "type": "mono"
+  },
+  "ibm": {
+    "path": "icons/color/ibm.svg",
+    "type": "color"
+  },
+  "icloud": {
+    "path": "icons/color/icloud.svg",
+    "type": "color"
+  },
+  "ieee": {
+    "path": "icons/mono/ieee.svg",
+    "type": "mono"
+  },
+  "ikea": {
+    "path": "icons/mono/ikea.svg",
+    "type": "mono"
+  },
+  "imdb": {
+    "path": "icons/mono/imdb.svg",
+    "type": "mono"
+  },
+  "imgur": {
+    "path": "icons/mono/imgur.svg",
+    "type": "mono"
+  },
+  "inoreader": {
+    "path": "icons/mono/inoreader.svg",
+    "type": "mono"
+  },
+  "instagram": {
+    "path": "icons/color/instagram.svg",
+    "type": "color"
+  },
+  "intel": {
+    "path": "icons/mono/intel.svg",
+    "type": "mono"
+  },
+  "intercom": {
+    "path": "icons/mono/intercom.svg",
+    "type": "mono"
+  },
+  "intuit": {
+    "path": "icons/mono/intuit.svg",
+    "type": "mono"
+  },
+  "itunes": {
+    "path": "icons/mono/itunes.svg",
+    "type": "mono"
+  },
+  "java": {
+    "path": "icons/color/java.svg",
+    "type": "color"
+  },
+  "jetbrains": {
+    "path": "icons/mono/jetbrains.svg",
+    "type": "mono"
+  },
+  "jfrog": {
+    "path": "icons/color/jfrog.svg",
+    "type": "color"
+  },
+  "jquery": {
+    "path": "icons/mono/jquery.svg",
+    "type": "mono"
+  },
+  "jsdelivr": {
+    "path": "icons/mono/jsdelivr.svg",
+    "type": "mono"
+  },
+  "juejin": {
+    "path": "icons/mono/juejin.svg",
+    "type": "mono"
+  },
+  "kaggle": {
+    "path": "icons/mono/kaggle.svg",
+    "type": "mono"
+  },
+  "kakao": {
+    "path": "icons/mono/kakao.svg",
+    "type": "mono"
+  },
+  "kaspersky": {
+    "path": "icons/mono/kaspersky.svg",
+    "type": "mono"
+  },
+  "keybase": {
+    "path": "icons/mono/keybase.svg",
+    "type": "mono"
+  },
+  "khanacademy": {
+    "path": "icons/mono/khanacademy.svg",
+    "type": "mono"
+  },
+  "kick": {
+    "path": "icons/color/kick.svg",
+    "type": "color"
+  },
+  "kinopoisk": {
+    "path": "icons/mono/kinopoisk.svg",
+    "type": "mono"
+  },
+  "kinopub": {
+    "path": "icons/color/kinopub.svg",
+    "type": "color"
+  },
+  "kodi": {
+    "path": "icons/color/kodi.svg",
+    "type": "color"
+  },
+  "konami": {
+    "path": "icons/mono/konami.svg",
+    "type": "mono"
+  },
+  "kuaishou": {
+    "path": "icons/mono/kuaishou.svg",
+    "type": "mono"
+  },
+  "kubernetes": {
+    "path": "icons/color/kubernetes.svg",
+    "type": "color"
+  },
+  "kucoin": {
+    "path": "icons/mono/kucoin.svg",
+    "type": "mono"
+  },
+  "laracasts": {
+    "path": "icons/color/laracasts.svg",
+    "type": "color"
+  },
+  "lark": {
+    "path": "icons/color/lark.svg",
+    "type": "color"
+  },
+  "lastpass": {
+    "path": "icons/color/lastpass.svg",
+    "type": "color"
+  },
+  "launchpad": {
+    "path": "icons/mono/launchpad.svg",
+    "type": "mono"
+  },
+  "lenovo": {
+    "path": "icons/color/lenovo.svg",
+    "type": "color"
+  },
+  "letsencrypt": {
+    "path": "icons/mono/letsencrypt.svg",
+    "type": "mono"
+  },
+  "lg": {
+    "path": "icons/mono/lg.svg",
+    "type": "mono"
+  },
+  "liberapay": {
+    "path": "icons/mono/liberapay.svg",
+    "type": "mono"
+  },
+  "librewolf": {
+    "path": "icons/color/librewolf.svg",
+    "type": "color"
+  },
+  "line": {
+    "path": "icons/mono/line.svg",
+    "type": "mono"
+  },
+  "linux": {
+    "path": "icons/color/linux.svg",
+    "type": "color"
+  },
+  "linuxdo": {
+    "path": "icons/color/linuxdo.svg",
+    "type": "color"
+  },
+  "livejournal": {
+    "path": "icons/mono/livejournal.svg",
+    "type": "mono"
+  },
+  "logitech": {
+    "path": "icons/color/logitech.svg",
+    "type": "color"
+  },
+  "mapbox": {
+    "path": "icons/mono/mapbox.svg",
+    "type": "mono"
+  },
+  "mastercard": {
+    "path": "icons/mono/mastercard.svg",
+    "type": "mono"
+  },
+  "matrix": {
+    "path": "icons/color/matrix.svg",
+    "type": "color"
+  },
+  "mcdonalds": {
+    "path": "icons/mono/mcdonalds.svg",
+    "type": "mono"
+  },
+  "medium": {
+    "path": "icons/color/medium.svg",
+    "type": "color"
+  },
+  "mega": {
+    "path": "icons/mono/mega.svg",
+    "type": "mono"
+  },
+  "meituan": {
+    "path": "icons/mono/meituan.svg",
+    "type": "mono"
+  },
+  "meizu": {
+    "path": "icons/mono/meizu.svg",
+    "type": "mono"
+  },
+  "messenger": {
+    "path": "icons/mono/messenger.svg",
+    "type": "mono"
+  },
+  "meta": {
+    "path": "icons/color/meta.svg",
+    "type": "color"
+  },
+  "metabrainz": {
+    "path": "icons/color/metabrainz.svg",
+    "type": "color"
+  },
+  "metacritic": {
+    "path": "icons/mono/metacritic.svg",
+    "type": "mono"
+  },
+  "mihoyo": {
+    "path": "icons/mono/mihoyo.svg",
+    "type": "mono"
+  },
+  "mikrotik": {
+    "path": "icons/color/mikrotik.svg",
+    "type": "color"
+  },
+  "mistralai": {
+    "path": "icons/mistralai.svg",
+    "type": "mono"
+  },
+  "netflix": {
+    "path": "icons/netflix.svg",
+    "type": "mono"
+  },
+  "notion": {
+    "path": "icons/notion.svg",
+    "type": "mono"
+  },
+  "npm": {
+    "path": "icons/npm.svg",
+    "type": "mono"
+  },
+  "paypal": {
+    "path": "icons/paypal.svg",
+    "type": "mono"
+  },
+  "perplexity": {
+    "path": "icons/perplexity.svg",
+    "type": "mono"
+  },
+  "pinterest": {
+    "path": "icons/pinterest.svg",
+    "type": "mono"
+  },
+  "proton": {
+    "path": "icons/proton.svg",
+    "type": "mono"
+  },
+  "pypi": {
+    "path": "icons/pypi.svg",
+    "type": "mono"
+  },
+  "reddit": {
+    "path": "icons/reddit.svg",
+    "type": "mono"
+  },
+  "signal": {
+    "path": "icons/signal.svg",
+    "type": "mono"
+  },
+  "spotify": {
+    "path": "icons/spotify.svg",
+    "type": "mono"
+  },
+  "stackoverflow": {
+    "path": "icons/stackoverflow.svg",
+    "type": "mono"
+  },
+  "steam": {
+    "path": "icons/steam.svg",
+    "type": "mono"
+  },
+  "stripe": {
+    "path": "icons/stripe.svg",
+    "type": "mono"
+  },
+  "telegram": {
+    "path": "icons/telegram.svg",
+    "type": "mono"
+  },
+  "tiktok": {
+    "path": "icons/tiktok.svg",
+    "type": "mono"
+  },
+  "twitch": {
+    "path": "icons/twitch.svg",
+    "type": "mono"
+  },
+  "whatsapp": {
+    "path": "icons/whatsapp.svg",
+    "type": "mono"
+  },
+  "x": {
+    "path": "icons/x.svg",
+    "type": "mono"
+  },
+  "youtube": {
+    "path": "icons/youtube.svg",
+    "type": "mono"
+  },
+  "zoom": {
+    "path": "icons/zoom.svg",
+    "type": "mono"
+  }
+}
