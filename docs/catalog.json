@@ -853,11 +853,11 @@
   },
   {
     "name": "category-ai-!cn",
-    "count": 219
+    "count": 223
   },
   {
     "name": "category-ai-chat-!cn",
-    "count": 219
+    "count": 223
   },
   {
     "name": "category-ai-cn",
@@ -932,6 +932,10 @@
     "count": 99
   },
   {
+    "name": "category-cn-expat",
+    "count": 384
+  },
+  {
     "name": "category-collaborate-cn",
     "count": 26
   },
@@ -941,7 +945,7 @@
   },
   {
     "name": "category-companies",
-    "count": 8676
+    "count": 8680
   },
   {
     "name": "category-consent-management",
@@ -985,7 +989,7 @@
   },
   {
     "name": "category-education-cn",
-    "count": 202
+    "count": 214
   },
   {
     "name": "category-education-ir",
@@ -1013,7 +1017,7 @@
   },
   {
     "name": "category-entertainment-cn",
-    "count": 944
+    "count": 961
   },
   {
     "name": "category-entertainment-ru",
@@ -1061,11 +1065,11 @@
   },
   {
     "name": "category-games-cn",
-    "count": 299
+    "count": 312
   },
   {
     "name": "category-games",
-    "count": 1186
+    "count": 1199
   },
   {
     "name": "category-gov-ir",
@@ -1101,11 +1105,11 @@
   },
   {
     "name": "category-logistics-cn",
-    "count": 158
+    "count": 160
   },
   {
     "name": "category-media-cn",
-    "count": 461
+    "count": 464
   },
   {
     "name": "category-media-ir",
@@ -1217,7 +1221,7 @@
   },
   {
     "name": "category-ru",
-    "count": 2455
+    "count": 2456
   },
   {
     "name": "category-scholar-!cn",
@@ -1253,7 +1257,7 @@
   },
   {
     "name": "category-social-media-cn",
-    "count": 114
+    "count": 117
   },
   {
     "name": "category-social-media-ir",
@@ -1329,7 +1333,7 @@
   },
   {
     "name": "cctv",
-    "count": 44
+    "count": 47
   },
   {
     "name": "cdek",
@@ -1397,7 +1401,7 @@
   },
   {
     "name": "chinamobile",
-    "count": 39
+    "count": 41
   },
   {
     "name": "chinanews",
@@ -1405,7 +1409,7 @@
   },
   {
     "name": "chinapost",
-    "count": 19
+    "count": 20
   },
   {
     "name": "chinapower",
@@ -1417,7 +1421,7 @@
   },
   {
     "name": "chinatelecom",
-    "count": 21
+    "count": 22
   },
   {
     "name": "chinatower",
@@ -1513,7 +1517,7 @@
   },
   {
     "name": "cn",
-    "count": 8571
+    "count": 8664
   },
   {
     "name": "cnb",
@@ -2385,11 +2389,11 @@
   },
   {
     "name": "geolocation-!cn",
-    "count": 25908
+    "count": 25912
   },
   {
     "name": "geolocation-cn",
-    "count": 8540
+    "count": 8633
   },
   {
     "name": "gettyimages",
@@ -2585,7 +2589,7 @@
   },
   {
     "name": "haier",
-    "count": 4
+    "count": 7
   },
   {
     "name": "hainanairlines",
@@ -2673,7 +2677,7 @@
   },
   {
     "name": "hisense",
-    "count": 6
+    "count": 8
   },
   {
     "name": "hitun",
@@ -2813,7 +2817,7 @@
   },
   {
     "name": "hupu",
-    "count": 4
+    "count": 5
   },
   {
     "name": "hupun",
@@ -3517,11 +3521,11 @@
   },
   {
     "name": "mailru-group",
-    "count": 300
+    "count": 301
   },
   {
     "name": "mailru",
-    "count": 300
+    "count": 301
   },
   {
     "name": "mainichi",
@@ -3628,8 +3632,12 @@
     "count": 4
   },
   {
+    "name": "meta-ai",
+    "count": 8
+  },
+  {
     "name": "meta",
-    "count": 556
+    "count": 559
   },
   {
     "name": "metabrainz",
@@ -3661,7 +3669,7 @@
   },
   {
     "name": "midea",
-    "count": 10
+    "count": 13
   },
   {
     "name": "mihoyo-cn",
@@ -4477,7 +4485,7 @@
   },
   {
     "name": "qihoo360",
-    "count": 112
+    "count": 117
   },
   {
     "name": "qimao",
@@ -4893,6 +4901,10 @@
   },
   {
     "name": "skyperfect",
+    "count": 7
+  },
+  {
+    "name": "skyworth",
     "count": 7
   },
   {
@@ -6029,7 +6041,7 @@
   },
   {
     "name": "xueersi",
-    "count": 12
+    "count": 15
   },
   {
     "name": "xueqiu",
@@ -6069,7 +6081,7 @@
   },
   {
     "name": "yokaverse",
-    "count": 7
+    "count": 9
   },
   {
     "name": "yomiuri",

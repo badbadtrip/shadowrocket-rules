@@ -1,6 +1,6 @@
 # Source: v2fly/domain-list-community
 # Category: geolocation-!cn
-# Rules: 25908
+# Rules: 25912
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,1password.drift.click
@@ -2449,6 +2449,7 @@ DOMAIN-SUFFIX,ai-bank.ru
 DOMAIN-SUFFIX,ai-robotics.gmo
 DOMAIN-SUFFIX,ai-sdk.dev
 DOMAIN-SUFFIX,ai-web3.gmo
+DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,ai7995.site
 DOMAIN-SUFFIX,ai91porn.cc
@@ -2456,6 +2457,7 @@ DOMAIN-SUFFIX,aiaa.org
 DOMAIN-SUFFIX,aiasahi.jp
 DOMAIN-SUFFIX,aicode.googleapis.com
 DOMAIN-SUFFIX,aida.googleapis.com
+DOMAIN-SUFFIX,aidemos.meta.com
 DOMAIN-SUFFIX,aimei133.com
 DOMAIN-SUFFIX,aimsciences.org
 DOMAIN-SUFFIX,aipa553.com
@@ -23341,6 +23343,7 @@ DOMAIN-SUFFIX,viacomcbspressexpress.com
 DOMAIN-SUFFIX,viber.co
 DOMAIN-SUFFIX,viber.com
 DOMAIN-SUFFIX,viber.me
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,video-jav.net
 DOMAIN-SUFFIX,video-one.com
 DOMAIN-SUFFIX,video.fc2.com
@@ -25388,6 +25391,7 @@ DOMAIN-SUFFIX,yazhouse8.com
 DOMAIN-SUFFIX,yb-payment.ru
 DOMAIN-SUFFIX,yccdn.ru
 DOMAIN-SUFFIX,yclients.com
+DOMAIN-SUFFIX,yclients.ru
 DOMAIN-SUFFIX,ycombinator.com
 DOMAIN-SUFFIX,ydb.tech
 DOMAIN-SUFFIX,ydn.com.tw

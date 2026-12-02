@@ -1,6 +1,6 @@
 # Source: v2fly/domain-list-community
 # Category: category-companies
-# Rules: 8676
+# Rules: 8680
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,2mdn-cn.net
@@ -1225,9 +1225,11 @@ DOMAIN-SUFFIX,affinity.studio
 DOMAIN-SUFFIX,aggresmart.com
 DOMAIN-SUFFIX,ai-robotics.gmo
 DOMAIN-SUFFIX,ai-web3.gmo
+DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aicode.googleapis.com
 DOMAIN-SUFFIX,aida.googleapis.com
+DOMAIN-SUFFIX,aidemos.meta.com
 DOMAIN-SUFFIX,air-watch.com
 DOMAIN-SUFFIX,airgonetworks.com
 DOMAIN-SUFFIX,airgunstudio.com
@@ -7827,6 +7829,7 @@ DOMAIN-SUFFIX,vezet.ru
 DOMAIN-SUFFIX,vfabric.net
 DOMAIN-SUFFIX,vfsforgit.com
 DOMAIN-SUFFIX,vfsforgit.org
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,videobreakdown.com
 DOMAIN-SUFFIX,videochampion.com
 DOMAIN-SUFFIX,videoindexer.ai
@@ -8454,6 +8457,7 @@ DOMAIN-SUFFIX,yastatic.net
 DOMAIN-SUFFIX,yb-payment.ru
 DOMAIN-SUFFIX,yccdn.ru
 DOMAIN-SUFFIX,yclients.com
+DOMAIN-SUFFIX,yclients.ru
 DOMAIN-SUFFIX,ydb.tech
 DOMAIN-SUFFIX,yho.com
 DOMAIN-SUFFIX,yimg.com
