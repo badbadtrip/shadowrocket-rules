@@ -1,6 +1,6 @@
 # Source: v2fly/domain-list-community
 # Category: category-bank-ru
-# Rules: 358
+# Rules: 359
 DOMAIN,edu.tinkoff.ru
 DOMAIN,education.tbank.ru
 DOMAIN,visor.sberbank.ru
@@ -187,6 +187,7 @@ DOMAIN-SUFFIX,okbank.ru
 DOMAIN-SUFFIX,orbank.ru
 DOMAIN-SUFFIX,otpbank.ru
 DOMAIN-SUFFIX,payment.ru
+DOMAIN-SUFFIX,payzonaecom.com
 DOMAIN-SUFFIX,pervbank.ru
 DOMAIN-SUFFIX,phoenix-ca.ru
 DOMAIN-SUFFIX,pikhtabank.ru
