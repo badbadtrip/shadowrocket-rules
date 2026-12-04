@@ -15,11 +15,11 @@ Updated every 6 hours via GitHub Actions.
 
 | Name | Source | Rules | Subscription |
 | --- | --- | ---: | --- |
-| OpenAI | openai | 24 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/OpenAI.list) |
+| OpenAI | openai | 28 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/OpenAI.list) |
 | Anthropic | anthropic | 21 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/Anthropic.list) |
 | Gemini | google-deepmind | 50 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/Gemini.list) |
 | Spotify | spotify | 28 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/Spotify.list) |
-| AI-All | category-ai-!cn | 223 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/AI-All.list) |
+| AI-All | category-ai-!cn | 227 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/AI-All.list) |
 
 ## Shadowrocket usage
 
@@ -243,12 +243,12 @@ FINAL,DIRECT
 | casimages | 1 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/casimages.list) |
 | catchplay | 2 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/catchplay.list) |
 | category-acg | 9 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-acg.list) |
-| category-ads | 849 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-ads.list) |
-| category-ads-all | 909 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-ads-all.list) |
-| category-ads-and-telemetry | 890 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-ads-and-telemetry.list) |
+| category-ads | 851 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-ads.list) |
+| category-ads-all | 911 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-ads-all.list) |
+| category-ads-and-telemetry | 892 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-ads-and-telemetry.list) |
 | category-ads-ir | 7 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-ads-ir.list) |
-| category-ai-!cn | 223 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-ai-!cn.list) |
-| category-ai-chat-!cn | 223 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-ai-chat-!cn.list) |
+| category-ai-!cn | 227 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-ai-!cn.list) |
+| category-ai-chat-!cn | 227 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-ai-chat-!cn.list) |
 | category-ai-cn | 133 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-ai-cn.list) |
 | category-ai-ru | 13 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-ai-ru.list) |
 | category-android-app-download | 11 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-android-app-download.list) |
@@ -267,7 +267,7 @@ FINAL,DIRECT
 | category-cas | 259 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-cas.list) |
 | category-cdn-!cn | 197 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-cdn-!cn.list) |
 | category-cdn-cn | 99 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-cdn-cn.list) |
-| category-cn-expat | 384 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-cn-expat.list) |
+| category-cn-expat | 387 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-cn-expat.list) |
 | category-collaborate-cn | 26 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-collaborate-cn.list) |
 | category-communication | 160 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-communication.list) |
 | category-companies | 8680 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-companies.list) |
@@ -355,7 +355,7 @@ FINAL,DIRECT
 | category-tech-ir | 45 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-tech-ir.list) |
 | category-tech-media | 26 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-tech-media.list) |
 | category-tech-media-ru | 34 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-tech-media-ru.list) |
-| category-telemetry | 237 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-telemetry.list) |
+| category-telemetry | 239 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-telemetry.list) |
 | category-tm | 73 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-tm.list) |
 | category-travel-ir | 7 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-travel-ir.list) |
 | category-travel-ru | 25 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-travel-ru.list) |
@@ -413,7 +413,7 @@ FINAL,DIRECT
 | cloudns | 2 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/cloudns.list) |
 | clubhouse | 3 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/clubhouse.list) |
 | cmb | 22 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/cmb.list) |
-| cn | 8687 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/cn.list) |
+| cn | 8684 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/cn.list) |
 | cnb | 2 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/cnb.list) |
 | cnbc | 3 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/cnbc.list) |
 | cnbeta | 3 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/cnbeta.list) |
@@ -631,8 +631,8 @@ FINAL,DIRECT
 | geetest | 2 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/geetest.list) |
 | gemfury | 6 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/gemfury.list) |
 | genotek-ru | 9 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/genotek-ru.list) |
-| geolocation-!cn | 25913 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/geolocation-!cn.list) |
-| geolocation-cn | 8656 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/geolocation-cn.list) |
+| geolocation-!cn | 25917 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/geolocation-!cn.list) |
+| geolocation-cn | 8653 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/geolocation-cn.list) |
 | gettyimages | 25 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/gettyimages.list) |
 | getui | 7 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/getui.list) |
 | gfycat | 1 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/gfycat.list) |
@@ -1065,7 +1065,7 @@ FINAL,DIRECT
 | oneplus | 8 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/oneplus.list) |
 | ookla-speedtest | 20 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/ookla-speedtest.list) |
 | op | 2 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/op.list) |
-| openai | 24 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/openai.list) |
+| openai | 28 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/openai.list) |
 | opencollective | 1 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/opencollective.list) |
 | openjsfoundation | 13 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/openjsfoundation.list) |
 | openrec | 2 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/openrec.list) |

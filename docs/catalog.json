@@ -837,11 +837,11 @@
   },
   {
     "name": "category-ads-all",
-    "count": 909
+    "count": 911
   },
   {
     "name": "category-ads-and-telemetry",
-    "count": 890
+    "count": 892
   },
   {
     "name": "category-ads-ir",
@@ -849,15 +849,15 @@
   },
   {
     "name": "category-ads",
-    "count": 849
+    "count": 851
   },
   {
     "name": "category-ai-!cn",
-    "count": 223
+    "count": 227
   },
   {
     "name": "category-ai-chat-!cn",
-    "count": 223
+    "count": 227
   },
   {
     "name": "category-ai-cn",
@@ -933,7 +933,7 @@
   },
   {
     "name": "category-cn-expat",
-    "count": 384
+    "count": 387
   },
   {
     "name": "category-collaborate-cn",
@@ -1285,7 +1285,7 @@
   },
   {
     "name": "category-telemetry",
-    "count": 237
+    "count": 239
   },
   {
     "name": "category-tm",
@@ -1517,7 +1517,7 @@
   },
   {
     "name": "cn",
-    "count": 8687
+    "count": 8684
   },
   {
     "name": "cnb",
@@ -2389,11 +2389,11 @@
   },
   {
     "name": "geolocation-!cn",
-    "count": 25913
+    "count": 25917
   },
   {
     "name": "geolocation-cn",
-    "count": 8656
+    "count": 8653
   },
   {
     "name": "gettyimages",
@@ -4125,7 +4125,7 @@
   },
   {
     "name": "openai",
-    "count": 24
+    "count": 28
   },
   {
     "name": "opencollective",
