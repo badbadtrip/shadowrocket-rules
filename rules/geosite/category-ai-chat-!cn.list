@@ -1,6 +1,6 @@
 # Source: v2fly/domain-list-community
 # Category: category-ai-chat-!cn
-# Rules: 237
+# Rules: 238
 DOMAIN,ai.google.dev
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
@@ -133,6 +133,7 @@ DOMAIN-SUFFIX,envato.com
 DOMAIN-SUFFIX,envatousercontent.com
 DOMAIN-SUFFIX,flow.google
 DOMAIN-SUFFIX,flow.google.com
+DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,gateway.ai.cloudflare.com
 DOMAIN-SUFFIX,geller-pa.googleapis.com
 DOMAIN-SUFFIX,gemini.google

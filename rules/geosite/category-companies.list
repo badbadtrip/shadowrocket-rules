@@ -1,6 +1,6 @@
 # Source: v2fly/domain-list-community
 # Category: category-companies
-# Rules: 8687
+# Rules: 8688
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,2mdn-cn.net
@@ -4175,6 +4175,7 @@ DOMAIN-SUFFIX,g-ib.sg
 DOMAIN-SUFFIX,g-ib.us
 DOMAIN-SUFFIX,g-technology.com
 DOMAIN-SUFFIX,g-tun.com
+DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,g.cn
 DOMAIN-SUFFIX,g.co
 DOMAIN-SUFFIX,g.dev

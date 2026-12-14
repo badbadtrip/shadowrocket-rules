@@ -1,6 +1,6 @@
 # Source: v2fly/domain-list-community
 # Category: geolocation-!cn
-# Rules: 25930
+# Rules: 25934
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,1password.drift.click
@@ -2708,6 +2708,7 @@ DOMAIN-SUFFIX,alexafund.com.cn
 DOMAIN-SUFFIX,alexanderstreet.com
 DOMAIN-SUFFIX,alfa.me
 DOMAIN-SUFFIX,alfabank.ru
+DOMAIN-SUFFIX,alfabank.sale
 DOMAIN-SUFFIX,alfabank.st
 DOMAIN-SUFFIX,alfadirect.ru
 DOMAIN-SUFFIX,alfera.com.hk
@@ -10511,6 +10512,7 @@ DOMAIN-SUFFIX,g-technology.com
 DOMAIN-SUFFIX,g-tun.com
 DOMAIN-SUFFIX,g-tvapp.com
 DOMAIN-SUFFIX,g-xxxhub.com
+DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,g.cn
 DOMAIN-SUFFIX,g.co
 DOMAIN-SUFFIX,g.dev
@@ -21869,6 +21871,7 @@ DOMAIN-SUFFIX,t-msedge.net
 DOMAIN-SUFFIX,t-ofp.ru
 DOMAIN-SUFFIX,t-pulse.ru
 DOMAIN-SUFFIX,t-splines.com
+DOMAIN-SUFFIX,t-static-wv.ru
 DOMAIN-SUFFIX,t-static.ru
 DOMAIN-SUFFIX,t-stekovka.ru
 DOMAIN-SUFFIX,t-tech.dev
@@ -21954,6 +21957,7 @@ DOMAIN-SUFFIX,taylorandfrancis.com
 DOMAIN-SUFFIX,taylorfrancis.com
 DOMAIN-SUFFIX,tb-esim.ru
 DOMAIN-SUFFIX,tb.pro
+DOMAIN-SUFFIX,tb.ru
 DOMAIN-SUFFIX,tbank-online.com
 DOMAIN-SUFFIX,tbank.ru
 DOMAIN-SUFFIX,tbib.org

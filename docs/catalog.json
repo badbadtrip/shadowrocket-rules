@@ -245,7 +245,7 @@
   },
   {
     "name": "alphabet",
-    "count": 1141
+    "count": 1142
   },
   {
     "name": "amap",
@@ -853,11 +853,11 @@
   },
   {
     "name": "category-ai-!cn",
-    "count": 237
+    "count": 238
   },
   {
     "name": "category-ai-chat-!cn",
-    "count": 237
+    "count": 238
   },
   {
     "name": "category-ai-cn",
@@ -865,7 +865,7 @@
   },
   {
     "name": "category-ai-ru",
-    "count": 13
+    "count": 14
   },
   {
     "name": "category-android-app-download",
@@ -901,7 +901,7 @@
   },
   {
     "name": "category-bank-ru",
-    "count": 359
+    "count": 362
   },
   {
     "name": "category-betting-ru",
@@ -945,7 +945,7 @@
   },
   {
     "name": "category-companies",
-    "count": 8687
+    "count": 8688
   },
   {
     "name": "category-consent-management",
@@ -997,7 +997,7 @@
   },
   {
     "name": "category-education-ru",
-    "count": 20
+    "count": 21
   },
   {
     "name": "category-electronic-cn",
@@ -1029,7 +1029,7 @@
   },
   {
     "name": "category-finance",
-    "count": 664
+    "count": 667
   },
   {
     "name": "category-flight-simulator",
@@ -1093,7 +1093,7 @@
   },
   {
     "name": "category-ip-geo-detect",
-    "count": 1703
+    "count": 1704
   },
   {
     "name": "category-ipfs",
@@ -1221,7 +1221,7 @@
   },
   {
     "name": "category-ru",
-    "count": 2457
+    "count": 2466
   },
   {
     "name": "category-scholar-!cn",
@@ -2389,7 +2389,7 @@
   },
   {
     "name": "geolocation-!cn",
-    "count": 25930
+    "count": 25934
   },
   {
     "name": "geolocation-cn",
@@ -2497,11 +2497,11 @@
   },
   {
     "name": "google-deepmind",
-    "count": 57
+    "count": 58
   },
   {
     "name": "google-gemini",
-    "count": 57
+    "count": 58
   },
   {
     "name": "google-play",
@@ -2525,7 +2525,7 @@
   },
   {
     "name": "google",
-    "count": 1131
+    "count": 1132
   },
   {
     "name": "googlefcm",
@@ -5249,7 +5249,7 @@
   },
   {
     "name": "tbank-ru",
-    "count": 112
+    "count": 114
   },
   {
     "name": "tcl",
