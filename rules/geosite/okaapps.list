@@ -1,4 +1,5 @@
 # Source: v2fly/domain-list-community
 # Category: okaapps
-# Rules: 1
+# Rules: 2
 DOMAIN-SUFFIX,okaapps.com
+DOMAIN-SUFFIX,zh.okaapps.com

@@ -1,7 +1,6 @@
 # Source: v2fly/domain-list-community
 # Category: aliyun-drive
-# Rules: 6
-DOMAIN-SUFFIX,alicloudccp.com
+# Rules: 5
 DOMAIN-SUFFIX,alipan.com
 DOMAIN-SUFFIX,aliyundrive.cloud
 DOMAIN-SUFFIX,aliyundrive.com
