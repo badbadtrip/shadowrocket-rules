@@ -853,15 +853,15 @@
   },
   {
     "name": "category-ai-!cn",
-    "count": 239
+    "count": 241
   },
   {
     "name": "category-ai-chat-!cn",
-    "count": 239
+    "count": 241
   },
   {
     "name": "category-ai-cn",
-    "count": 131
+    "count": 133
   },
   {
     "name": "category-ai-ru",
@@ -965,7 +965,7 @@
   },
   {
     "name": "category-dev-cn",
-    "count": 148
+    "count": 149
   },
   {
     "name": "category-dev",
@@ -1093,7 +1093,7 @@
   },
   {
     "name": "category-ip-geo-detect",
-    "count": 1704
+    "count": 1705
   },
   {
     "name": "category-ipfs",
@@ -1517,7 +1517,7 @@
   },
   {
     "name": "cn",
-    "count": 8687
+    "count": 8690
   },
   {
     "name": "cnb",
@@ -2389,11 +2389,11 @@
   },
   {
     "name": "geolocation-!cn",
-    "count": 25943
+    "count": 25945
   },
   {
     "name": "geolocation-cn",
-    "count": 8656
+    "count": 8659
   },
   {
     "name": "gettyimages",
@@ -2433,7 +2433,7 @@
   },
   {
     "name": "gitee",
-    "count": 3
+    "count": 4
   },
   {
     "name": "github-copilot",
@@ -4125,7 +4125,7 @@
   },
   {
     "name": "openai",
-    "count": 28
+    "count": 29
   },
   {
     "name": "opencollective",
@@ -4185,7 +4185,7 @@
   },
   {
     "name": "oschina",
-    "count": 4
+    "count": 5
   },
   {
     "name": "oskelly",
