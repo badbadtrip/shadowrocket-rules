@@ -1,6 +1,7 @@
 # Source: v2fly/domain-list-community
 # Category: apple-music
-# Rules: 18
+# Rules: 19
+DOMAIN,amp-api-edge.media.apple.com
 DOMAIN,amp-api-edge.music.apple.com
 DOMAIN,amp-api.music.apple.com
 DOMAIN,js-cdn.music.apple.com
