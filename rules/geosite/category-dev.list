@@ -1,6 +1,6 @@
 # Source: v2fly/domain-list-community
 # Category: category-dev
-# Rules: 708
+# Rules: 709
 DOMAIN,amp.akamaized.net
 DOMAIN,android.googlesource.com
 DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net
@@ -575,6 +575,7 @@ DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,serverfault.com
 DOMAIN-SUFFIX,servicetalk.io
 DOMAIN-SUFFIX,sf.net
+DOMAIN-SUFFIX,shadcn.com
 DOMAIN-SUFFIX,shellcheck.net
 DOMAIN-SUFFIX,shields.io
 DOMAIN-SUFFIX,snap-telemetry.io

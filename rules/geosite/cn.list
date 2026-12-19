@@ -1,6 +1,6 @@
 # Source: v2fly/domain-list-community
 # Category: cn
-# Rules: 8690
+# Rules: 8692
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,ads3-normal-hl.zijieapi.com
 DOMAIN,ads3-normal.zijieapi.com
@@ -3110,6 +3110,8 @@ DOMAIN-SUFFIX,finzfin.com
 DOMAIN-SUFFIX,fixdown.com
 DOMAIN-SUFFIX,fjctyiptv.cn
 DOMAIN-SUFFIX,fjsen.com
+DOMAIN-SUFFIX,flashcat.cloud
+DOMAIN-SUFFIX,flashduty.com
 DOMAIN-SUFFIX,flgff.cn
 DOMAIN-SUFFIX,fliggy.com
 DOMAIN-SUFFIX,flowus.cn
