@@ -853,11 +853,11 @@
   },
   {
     "name": "category-ai-!cn",
-    "count": 241
+    "count": 249
   },
   {
     "name": "category-ai-chat-!cn",
-    "count": 241
+    "count": 249
   },
   {
     "name": "category-ai-cn",
@@ -969,7 +969,7 @@
   },
   {
     "name": "category-dev",
-    "count": 709
+    "count": 741
   },
   {
     "name": "category-documents-cn",
@@ -1029,7 +1029,7 @@
   },
   {
     "name": "category-finance",
-    "count": 667
+    "count": 1277
   },
   {
     "name": "category-flight-simulator",
@@ -2389,7 +2389,7 @@
   },
   {
     "name": "geolocation-!cn",
-    "count": 25950
+    "count": 25962
   },
   {
     "name": "geolocation-cn",
@@ -5681,7 +5681,7 @@
   },
   {
     "name": "vercel",
-    "count": 27
+    "count": 32
   },
   {
     "name": "verisign-pki",
