@@ -1,6 +1,8 @@
 # Source: v2fly/domain-list-community
 # Category: xiaomi-ai
-# Rules: 3
+# Rules: 5
 DOMAIN-SUFFIX,miaibox.com
+DOMAIN-SUFFIX,mimo.mi.com
+DOMAIN-SUFFIX,mimo.xiaomi.com
 DOMAIN-SUFFIX,xiaoaiassist.com
 DOMAIN-SUFFIX,xiaomimimo.com
