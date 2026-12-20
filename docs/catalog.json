@@ -1025,7 +1025,7 @@
   },
   {
     "name": "category-entertainment",
-    "count": 2176
+    "count": 2198
   },
   {
     "name": "category-finance",
@@ -1061,7 +1061,7 @@
   },
   {
     "name": "category-games-!cn",
-    "count": 887
+    "count": 909
   },
   {
     "name": "category-games-cn",
@@ -1069,7 +1069,7 @@
   },
   {
     "name": "category-games",
-    "count": 1199
+    "count": 1221
   },
   {
     "name": "category-gov-ir",
@@ -2389,7 +2389,7 @@
   },
   {
     "name": "geolocation-!cn",
-    "count": 25971
+    "count": 25993
   },
   {
     "name": "geolocation-cn",
@@ -4645,7 +4645,7 @@
   },
   {
     "name": "riot",
-    "count": 54
+    "count": 76
   },
   {
     "name": "roblox",
