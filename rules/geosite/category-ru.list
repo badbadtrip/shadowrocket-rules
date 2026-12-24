@@ -1,6 +1,6 @@
 # Source: v2fly/domain-list-community
 # Category: category-ru
-# Rules: 2474
+# Rules: 2475
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,activate.activation-v2.kaspersky.com
@@ -618,6 +618,7 @@ DOMAIN-SUFFIX,de-rt.org
 DOMAIN-SUFFIX,de-rtnews.com
 DOMAIN-SUFFIX,de-rtnews.net
 DOMAIN-SUFFIX,delivery-club.ru
+DOMAIN-SUFFIX,delta-dubbing.online
 DOMAIN-SUFFIX,deltacredit.ru
 DOMAIN-SUFFIX,depository.ru
 DOMAIN-SUFFIX,derbent.ru
