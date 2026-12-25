@@ -920,6 +920,10 @@
     "count": 37
   },
   {
+    "name": "category-captcha",
+    "count": 55
+  },
+  {
     "name": "category-cas",
     "count": 259
   },
@@ -1517,7 +1521,7 @@
   },
   {
     "name": "cn",
-    "count": 8699
+    "count": 8701
   },
   {
     "name": "cnb",
@@ -2377,7 +2381,7 @@
   },
   {
     "name": "geetest",
-    "count": 2
+    "count": 4
   },
   {
     "name": "gemfury",
@@ -2393,7 +2397,7 @@
   },
   {
     "name": "geolocation-cn",
-    "count": 8668
+    "count": 8670
   },
   {
     "name": "gettyimages",
