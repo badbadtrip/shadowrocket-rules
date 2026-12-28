@@ -1,6 +1,7 @@
 # Source: v2fly/domain-list-community
 # Category: x
-# Rules: 29
+# Rules: 30
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,cms-twdigitalassets.com
 DOMAIN-SUFFIX,grok.com

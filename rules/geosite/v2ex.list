@@ -1,0 +1,6 @@
+# Source: v2fly/domain-list-community
+# Category: v2ex
+# Rules: 3
+DOMAIN-SUFFIX,v2ex.co
+DOMAIN-SUFFIX,v2ex.com
+DOMAIN-SUFFIX,v2ex.pro
