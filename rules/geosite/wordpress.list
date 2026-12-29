@@ -1,6 +1,8 @@
 # Source: v2fly/domain-list-community
 # Category: wordpress
-# Rules: 10
+# Rules: 12
+DOMAIN,stats.wordpress.com
+DOMAIN,stats.wp.com
 DOMAIN-SUFFIX,videopress.com
 DOMAIN-SUFFIX,w.org
 DOMAIN-SUFFIX,wordcamp.org

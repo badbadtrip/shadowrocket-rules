@@ -1,6 +1,6 @@
 # Source: v2fly/domain-list-community
 # Category: bytedance
-# Rules: 966
+# Rules: 970
 DOMAIN,ads3-normal-hl.zijieapi.com
 DOMAIN,ads3-normal.zijieapi.com
 DOMAIN,ads5-normal-hl.zijieapi.com
@@ -47,6 +47,9 @@ DOMAIN-SUFFIX,activity04.com
 DOMAIN-SUFFIX,activity05.com
 DOMAIN-SUFFIX,activitybyte.com
 DOMAIN-SUFFIX,ad.toutiao.com
+DOMAIN-SUFFIX,ads-api.tiktok.com
+DOMAIN-SUFFIX,ads-sg.tiktok.com
+DOMAIN-SUFFIX,ads.tiktok.com
 DOMAIN-SUFFIX,ai-guardrail.com
 DOMAIN-SUFFIX,ai-guardrail.com.cn
 DOMAIN-SUFFIX,ai-kaleidoscope.com
@@ -60,6 +63,7 @@ DOMAIN-SUFFIX,ali-restore.net
 DOMAIN-SUFFIX,amemv.cn
 DOMAIN-SUFFIX,amemv.com
 DOMAIN-SUFFIX,amemv.net
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
 DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,anycross.com
 DOMAIN-SUFFIX,api-building.fun
