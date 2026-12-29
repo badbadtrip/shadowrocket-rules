@@ -1,8 +1,10 @@
 # Source: v2fly/domain-list-community
 # Category: category-forums-ru
-# Rules: 11
+# Rules: 13
 DOMAIN-SUFFIX,dtf.ru
 DOMAIN-SUFFIX,joyreactor.cc
+DOMAIN-SUFFIX,li.ru
+DOMAIN-SUFFIX,liveinternet.ru
 DOMAIN-SUFFIX,opennet.dev
 DOMAIN-SUFFIX,opennet.ru
 DOMAIN-SUFFIX,pikabu.ru

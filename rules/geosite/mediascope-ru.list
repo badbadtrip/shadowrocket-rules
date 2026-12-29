@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: mediascope-ru
+# Rules: 2
+DOMAIN-SUFFIX,mediascope.net
+DOMAIN-SUFFIX,tns-counter.ru

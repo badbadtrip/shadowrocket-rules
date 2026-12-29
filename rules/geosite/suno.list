@@ -1,0 +1,5 @@
+# Source: v2fly/domain-list-community
+# Category: suno
+# Rules: 2
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com

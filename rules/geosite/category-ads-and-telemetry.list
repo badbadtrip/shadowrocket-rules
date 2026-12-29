@@ -1,6 +1,6 @@
 # Source: v2fly/domain-list-community
 # Category: category-ads-and-telemetry
-# Rules: 900
+# Rules: 898
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,ad-channel.diwodiwo.xyz
@@ -84,7 +84,6 @@ DOMAIN,click.rustore.ru
 DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN,crashlyticsreports-pa.googleapis.com
-DOMAIN,dc.applicationinsights.azure.com
 DOMAIN,dc.services.visualstudio.com
 DOMAIN,disney.my.sentry.io
 DOMAIN,error-tracking.megamarket.tech
@@ -95,7 +94,6 @@ DOMAIN,google-analytics-suite.ozon.ru
 DOMAIN,incoming-telemetry.thunderbird.net
 DOMAIN,incoming.telemetry.mozilla.org
 DOMAIN,informer.yandex.ru
-DOMAIN,live.applicationinsights.azure.com
 DOMAIN,log-sdk.gifshow.com
 DOMAIN,log.strm.yandex.ru
 DOMAIN,log3-applog-hl.fqnovel.com
@@ -370,6 +368,7 @@ DOMAIN-SUFFIX,app-analytics-services.com
 DOMAIN-SUFFIX,app-measurement-cn.com
 DOMAIN-SUFFIX,app-measurement.com
 DOMAIN-SUFFIX,apple.www.letv.com
+DOMAIN-SUFFIX,applicationinsights.azure.com
 DOMAIN-SUFFIX,applicationinsights.io
 DOMAIN-SUFFIX,applicationinsights.net
 DOMAIN-SUFFIX,applogcdn.com
@@ -593,7 +592,6 @@ DOMAIN-SUFFIX,imglnkd.com
 DOMAIN-SUFFIX,imgstat.baidu.com
 DOMAIN-SUFFIX,imp.go.sohu.com
 DOMAIN-SUFFIX,impact-ad.jp
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
 DOMAIN-SUFFIX,inner-active.mobi
 DOMAIN-SUFFIX,innovid.com
 DOMAIN-SUFFIX,insights-collector.gog.com

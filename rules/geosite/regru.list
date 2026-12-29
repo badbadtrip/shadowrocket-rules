@@ -1,6 +1,7 @@
 # Source: v2fly/domain-list-community
 # Category: regru
-# Rules: 3
+# Rules: 4
 DOMAIN-SUFFIX,reg.cloud
 DOMAIN-SUFFIX,reg.com
 DOMAIN-SUFFIX,reg.ru
+DOMAIN-SUFFIX,regprivate.ru
