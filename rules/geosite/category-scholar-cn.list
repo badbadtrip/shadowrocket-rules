@@ -1,6 +1,6 @@
 # Source: v2fly/domain-list-community
 # Category: category-scholar-cn
-# Rules: 96
+# Rules: 97
 DOMAIN-SUFFIX,16q.cn
 DOMAIN-SUFFIX,51ccd.com
 DOMAIN-SUFFIX,5read.com
@@ -12,6 +12,7 @@ DOMAIN-SUFFIX,bjinfobank.com
 DOMAIN-SUFFIX,blyun.com
 DOMAIN-SUFFIX,cae.cn
 DOMAIN-SUFFIX,cas.cn
+DOMAIN-SUFFIX,cass.cn
 DOMAIN-SUFFIX,ccf.org.cn
 DOMAIN-SUFFIX,chaoxing.cc
 DOMAIN-SUFFIX,chaoxing.com
