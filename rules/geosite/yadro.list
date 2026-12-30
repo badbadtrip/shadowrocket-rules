@@ -1,6 +1,5 @@
 # Source: v2fly/domain-list-community
 # Category: yadro
-# Rules: 3
+# Rules: 2
 DOMAIN-SUFFIX,yadro.com
-DOMAIN-SUFFIX,yadro.ru
 DOMAIN-SUFFIX,yadrocom.ru
