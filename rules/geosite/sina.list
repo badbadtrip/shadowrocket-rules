@@ -1,6 +1,6 @@
 # Source: v2fly/domain-list-community
 # Category: sina
-# Rules: 58
+# Rules: 59
 DOMAIN-SUFFIX,97973.com
 DOMAIN-SUFFIX,ad.sina.com.cn
 DOMAIN-SUFFIX,ad.us.sinaimg.cn
@@ -14,6 +14,7 @@ DOMAIN-SUFFIX,biz.weibo.com
 DOMAIN-SUFFIX,click.uve.mobile.sina.cn
 DOMAIN-SUFFIX,click.uve.weibo.com
 DOMAIN-SUFFIX,hk.weibo.com
+DOMAIN-SUFFIX,hstong.com
 DOMAIN-SUFFIX,krcom.cn
 DOMAIN-SUFFIX,log.mix.sina.com.cn
 DOMAIN-SUFFIX,log.sina.cn

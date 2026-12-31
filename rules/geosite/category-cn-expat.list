@@ -1,6 +1,6 @@
 # Source: v2fly/domain-list-community
 # Category: category-cn-expat
-# Rules: 393
+# Rules: 394
 DOMAIN,bytedance.map.fastly.net
 DOMAIN,community.oneplus.com
 DOMAIN,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
@@ -392,5 +392,6 @@ DOMAIN-SUFFIX,vivoglobal.com
 DOMAIN-SUFFIX,webnovel.com
 DOMAIN-SUFFIX,wetv.vip
 DOMAIN-SUFFIX,wetvinfo.com
+DOMAIN-SUFFIX,xiaomiauto.com
 DOMAIN-SUFFIX,youku.tv
 DOMAIN-SUFFIX,youkuplay.com

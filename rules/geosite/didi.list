@@ -1,6 +1,6 @@
 # Source: v2fly/domain-list-community
 # Category: didi
-# Rules: 12
+# Rules: 13
 DOMAIN-SUFFIX,didi-food.com
 DOMAIN-SUFFIX,didi.cn
 DOMAIN-SUFFIX,didialift.com
@@ -8,6 +8,7 @@ DOMAIN-SUFFIX,didiaustralia.blog
 DOMAIN-SUFFIX,didichuxing.com
 DOMAIN-SUFFIX,didiglobal.com
 DOMAIN-SUFFIX,didimobility.co.jp
+DOMAIN-SUFFIX,didipayment.com.cn
 DOMAIN-SUFFIX,didistatic.com
 DOMAIN-SUFFIX,diditaxi.com.cn
 DOMAIN-SUFFIX,hongyibo.com.cn

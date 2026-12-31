@@ -1,6 +1,6 @@
 # Source: v2fly/domain-list-community
 # Category: meituan
-# Rules: 19
+# Rules: 21
 DOMAIN-SUFFIX,100.me
 DOMAIN-SUFFIX,51ping.com
 DOMAIN-SUFFIX,baobaoaichi.cn
@@ -17,6 +17,8 @@ DOMAIN-SUFFIX,imaicai.mobi
 DOMAIN-SUFFIX,maoyan.com
 DOMAIN-SUFFIX,meituan.com
 DOMAIN-SUFFIX,meituan.net
+DOMAIN-SUFFIX,mt.cn
 DOMAIN-SUFFIX,mtyun.com
 DOMAIN-SUFFIX,neixin.cn
+DOMAIN-SUFFIX,qiandai.com
 DOMAIN-SUFFIX,sankuai.com

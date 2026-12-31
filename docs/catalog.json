@@ -545,7 +545,7 @@
   },
   {
     "name": "beisen",
-    "count": 8
+    "count": 9
   },
   {
     "name": "bestbuy",
@@ -881,11 +881,11 @@
   },
   {
     "name": "category-automobile-cn",
-    "count": 52
+    "count": 72
   },
   {
     "name": "category-bank-cn",
-    "count": 140
+    "count": 148
   },
   {
     "name": "category-bank-ir",
@@ -937,7 +937,7 @@
   },
   {
     "name": "category-cn-expat",
-    "count": 393
+    "count": 394
   },
   {
     "name": "category-collaborate-cn",
@@ -969,7 +969,7 @@
   },
   {
     "name": "category-dev-cn",
-    "count": 150
+    "count": 154
   },
   {
     "name": "category-dev",
@@ -977,7 +977,7 @@
   },
   {
     "name": "category-documents-cn",
-    "count": 23
+    "count": 26
   },
   {
     "name": "category-doh",
@@ -993,7 +993,7 @@
   },
   {
     "name": "category-education-cn",
-    "count": 214
+    "count": 222
   },
   {
     "name": "category-education-ir",
@@ -1017,11 +1017,11 @@
   },
   {
     "name": "category-enterprise-query-platform-cn",
-    "count": 13
+    "count": 15
   },
   {
     "name": "category-entertainment-cn",
-    "count": 979
+    "count": 982
   },
   {
     "name": "category-entertainment-ru",
@@ -1069,11 +1069,11 @@
   },
   {
     "name": "category-games-cn",
-    "count": 312
+    "count": 314
   },
   {
     "name": "category-games",
-    "count": 1223
+    "count": 1225
   },
   {
     "name": "category-gov-ir",
@@ -1113,7 +1113,7 @@
   },
   {
     "name": "category-media-cn",
-    "count": 464
+    "count": 488
   },
   {
     "name": "category-media-ir",
@@ -1261,7 +1261,7 @@
   },
   {
     "name": "category-social-media-cn",
-    "count": 117
+    "count": 118
   },
   {
     "name": "category-social-media-ir",
@@ -1449,7 +1449,7 @@
   },
   {
     "name": "citic",
-    "count": 17
+    "count": 19
   },
   {
     "name": "citizenlab",
@@ -1521,7 +1521,7 @@
   },
   {
     "name": "cn",
-    "count": 8736
+    "count": 8884
   },
   {
     "name": "cnb",
@@ -1665,7 +1665,7 @@
   },
   {
     "name": "ctrip",
-    "count": 46
+    "count": 47
   },
   {
     "name": "ctyun",
@@ -1793,7 +1793,7 @@
   },
   {
     "name": "didi",
-    "count": 12
+    "count": 13
   },
   {
     "name": "digicert",
@@ -2397,7 +2397,7 @@
   },
   {
     "name": "geolocation-cn",
-    "count": 8705
+    "count": 8853
   },
   {
     "name": "gettyimages",
@@ -2893,7 +2893,7 @@
   },
   {
     "name": "iflytek",
-    "count": 11
+    "count": 23
   },
   {
     "name": "ihuman",
@@ -3210,6 +3210,10 @@
   {
     "name": "kindle4rss",
     "count": 1
+  },
+  {
+    "name": "kingdee",
+    "count": 14
   },
   {
     "name": "kingkonglive",
@@ -3633,7 +3637,7 @@
   },
   {
     "name": "meituan",
-    "count": 19
+    "count": 21
   },
   {
     "name": "meizu",
@@ -3962,6 +3966,10 @@
   {
     "name": "nexusmods",
     "count": 2
+  },
+  {
+    "name": "nfnews",
+    "count": 7
   },
   {
     "name": "nga",
@@ -4893,7 +4901,7 @@
   },
   {
     "name": "sina",
-    "count": 58
+    "count": 59
   },
   {
     "name": "singtaonewscorp",
@@ -5333,7 +5341,7 @@
   },
   {
     "name": "tencent",
-    "count": 708
+    "count": 714
   },
   {
     "name": "tendcloud",
@@ -6041,7 +6049,7 @@
   },
   {
     "name": "xiaomi",
-    "count": 77
+    "count": 80
   },
   {
     "name": "xiaoyuzhou",
@@ -6058,6 +6066,10 @@
   {
     "name": "xingrz",
     "count": 1
+  },
+  {
+    "name": "xinhua",
+    "count": 9
   },
   {
     "name": "xnxx",
