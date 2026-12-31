@@ -1,6 +1,6 @@
 # Source: v2fly/domain-list-community
 # Category: tbank-ru
-# Rules: 114
+# Rules: 115
 DOMAIN,edu.tinkoff.ru
 DOMAIN,education.tbank.ru
 DOMAIN-SUFFIX,2w.ru
@@ -106,6 +106,7 @@ DOMAIN-SUFFIX,tinsurancefuture.ru
 DOMAIN-SUFFIX,tmiaf.ru
 DOMAIN-SUFFIX,tpension.ru
 DOMAIN-SUFFIX,travel-tec.ru
+DOMAIN-SUFFIX,tt.ru
 DOMAIN-SUFFIX,unidraw.io
 DOMAIN-SUFFIX,xn----7sbhmncai5a0arm7c1e.xn--p1ai
 DOMAIN-SUFFIX,xn----8sbkfzespdwig.xn--p1ai

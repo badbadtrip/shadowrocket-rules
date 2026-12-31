@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T19:32:08.817402+00:00",
+  "updated_at": "2026-12-31T06:22:36.664625+00:00",
   "upstream": "v2fly/domain-list-community",
-  "upstream_commit": "eb1a975c2602c0a031879c6754dd9b9fcaf99106",
+  "upstream_commit": "47dcab5ee1862c9ac8c0599be2135e2412baef93",
   "categories": 1569,
   "sync_interval_hours": 6
 }
