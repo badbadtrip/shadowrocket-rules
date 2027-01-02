@@ -1,6 +1,6 @@
 # Source: v2fly/domain-list-community
 # Category: category-ru
-# Rules: 2492
+# Rules: 2493
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,activate.activation-v2.kaspersky.com
@@ -834,6 +834,7 @@ DOMAIN-SUFFIX,gismeteo.ru
 DOMAIN-SUFFIX,gismeteo.st
 DOMAIN-SUFFIX,gitverse.ru
 DOMAIN-SUFFIX,gks.ru
+DOMAIN-SUFFIX,glinka.app
 DOMAIN-SUFFIX,gogettaxi.org
 DOMAIN-SUFFIX,goicq.org
 DOMAIN-SUFFIX,goodline.info

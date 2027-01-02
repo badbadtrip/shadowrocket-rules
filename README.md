@@ -340,7 +340,7 @@ FINAL,DIRECT
 | category-public-tracker | 270 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-public-tracker.list) |
 | category-remote-control | 8 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-remote-control.list) |
 | category-retail-ru | 82 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-retail-ru.list) |
-| category-ru | 2492 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-ru.list) |
+| category-ru | 2493 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-ru.list) |
 | category-scholar-!cn | 485 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-scholar-!cn.list) |
 | category-scholar-cn | 97 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-scholar-cn.list) |
 | category-scholar-hk | 33 | [Raw](https://raw.githubusercontent.com/badbadtrip/shadowrocket-rules/main/rules/geosite/category-scholar-hk.list) |
